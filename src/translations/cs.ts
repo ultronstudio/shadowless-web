@@ -19,7 +19,7 @@ export const csContent: Content = {
   },
   lore: {
     label: "Příběh",
-    title: "Adamsova rodina",
+    title: "Příběh rodiny Adamsovy",
     p1: "Dalton Adams se svou manželkou Lucy a synem Ethanem přijíždí do nového domova.",
     p2: "Dalton Adams se svou manželkou Lucy a synem Ethanem přijíždí do nového domova. Nový dům představuje příležitost začít znovu a vytvořit si společné vzpomínky.",
     p3: "Zpočátku se zdá být všechno v pořádku. Postupně se však objevují drobné nesrovnalosti. Předměty nejsou tam, kde by měly být, a známé prostory se mění.",

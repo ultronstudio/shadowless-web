@@ -37,14 +37,6 @@ export default function Hero({ content }: HeroProps) {
       </div>
 
       <div className="relative z-10 text-center px-4 max-w-4xl mx-auto flex flex-col items-center animate-fade-in">
-        <div className="mb-6 flex items-center gap-4 opacity-80">
-          <div className="h-px w-12 bg-blood"></div>
-          <h2 className="text-zinc-300 font-serif tracking-[0.3em] text-xs md:text-sm uppercase">
-            {content.subtitle}
-          </h2>
-          <div className="h-px w-12 bg-blood"></div>
-        </div>
-
         <div className="mb-8 opacity-0 animate-[fadeIn_2s_ease-out_forwards] drop-shadow-[0_0_15px_rgba(255,255,255,0.1)]">
           <Image
             src="/assets/img/logo-big.png"

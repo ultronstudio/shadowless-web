@@ -19,7 +19,7 @@ export const enContent: Content = {
   },
   lore: {
     label: "The Story",
-    title: "The Adams Family",
+    title: "The Story of the Adams Family",
     p1: "Dalton Adams arrives at a new home with his wife, Lucy, and their son, Ethan.",
     p2: "Dalton Adams arrives at his new home with his wife, Lucy, and their son, Ethan. It is an opportunity to start over and create new memories together.",
     p3: "At first, everything seems normal. Gradually, subtle inconsistencies begin to emerge. Objects are not where they should be, and familiar spaces change.",

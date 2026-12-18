@@ -11,9 +11,6 @@ export default function Lore({ content }: LoreProps) {
 
       <div className="max-w-4xl mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
-          <span className="font-serif text-blood tracking-[0.4em] text-xs uppercase mb-4 block">
-            {content.label}
-          </span>
           <h2 className="font-serif text-4xl md:text-6xl text-white mb-6">{content.title}</h2>
           <div className="h-px w-24 bg-zinc-800 mx-auto"></div>
         </div>

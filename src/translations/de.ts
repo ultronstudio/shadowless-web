@@ -19,7 +19,7 @@ export const deContent: Content = {
   },
   lore: {
     label: "Geschichte",
-    title: "Die Familie Adams",
+    title: "Die Geschichte der Familie Adams",
     p1: "Dalton Adams zieht mit seiner Frau Lucy und seinem Sohn Ethan in ein neues Zuhause.",
     p2: "Dalton Adams zieht gemeinsam mit seiner Frau Lucy und seinem Sohn Ethan in ein neues Zuhause. Es ist eine Gelegenheit, neu anzufangen und gemeinsame Erinnerungen zu schaffen.",
     p3: "Zunächst scheint alles normal zu sein. Doch nach und nach treten kleine Unstimmigkeiten auf. Gegenstände befinden sich nicht mehr an ihrem gewohnten Platz und vertraute Räume verändern sich.",
