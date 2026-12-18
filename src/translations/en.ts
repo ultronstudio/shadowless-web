@@ -19,16 +19,16 @@ export const enContent: Content = {
   },
   lore: {
     label: "The Story",
-    title: "A New Home",
+    title: "The Story of the Adams Family",
     p1: "Dalton Adams arrives at a new home with his wife, Lucy, and their son, Ethan.",
     p2: "Dalton Adams arrives at his new home with his wife, Lucy, and their son, Ethan. It is an opportunity to start over and create new memories together.",
     p3: "At first, everything seems normal. Gradually, subtle inconsistencies begin to emerge. Objects are not where they should be, and familiar spaces change.",
     quote: "\"Can you really trust what you see?\"",
-    p4: "The more you discover about Dalton and his family, the harder it becomes to distinguish reality from your own perceptions."
+    p4: "The deeper you delve into the story of the Adams family, the harder it becomes to distinguish reality from your own perceptions."
   },
   about: {
-    title: "About the Game",
-    titleHighlight: "",
+    title: "A Familiar World.",
+    titleHighlight: "Unfamiliar Rules.",
     envDescription: "Explore richly detailed environments that evolve with the story. Places that once felt safe gradually become sources of unease. Seemingly ordinary details may conceal important connections.",
     gameplayTitle: "Gameplay",
     gameplayPoints: [
@@ -71,6 +71,7 @@ export const enContent: Content = {
   },
   crowdfunding: {
     bank: {
+      "chooseTier": "Support rewards",
       "currencyNotice": "For international transfers, check your bank’s exchange rate and fees. The credited amount must be in CZK.",
       "tierLabel": "Support tier",
       "availabilityNotice": "Availability confirmed by email",

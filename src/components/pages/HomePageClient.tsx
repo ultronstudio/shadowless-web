@@ -8,10 +8,10 @@ import Gallery from "@/sections/Gallery";
 import { useLanguageContext } from "@/context/LanguageContext";
 
 export default function HomePageClient() {
-  const { content } = useLanguageContext();
+  const { content, isSwitching } = useLanguageContext();
   return (
     <div className="min-h-screen">
-      <main>
+      <main className={`transition-opacity duration-300 ${isSwitching ? "opacity-80" : "opacity-100"}`}>
         <Hero content={content.hero} />
         <Lore content={content.lore} />
         <About content={content.about} />

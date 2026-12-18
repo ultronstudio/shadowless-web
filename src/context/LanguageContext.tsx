@@ -6,6 +6,7 @@ import type { Content, Language } from '@/types';
 export interface LanguageContextValue {
   lang: Language;
   content: Content;
+  isSwitching: boolean;
   setLanguage: (lang: Language) => void;
 }
 

@@ -19,16 +19,16 @@ export const deContent: Content = {
   },
   lore: {
     label: "Geschichte",
-    title: "Ein neues Zuhause",
+    title: "Die Geschichte der Familie Adams",
     p1: "Dalton Adams zieht mit seiner Frau Lucy und seinem Sohn Ethan in ein neues Zuhause.",
     p2: "Dalton Adams zieht gemeinsam mit seiner Frau Lucy und seinem Sohn Ethan in ein neues Zuhause. Es ist eine Gelegenheit, neu anzufangen und gemeinsame Erinnerungen zu schaffen.",
     p3: "Zunächst scheint alles normal zu sein. Doch nach und nach treten kleine Unstimmigkeiten auf. Gegenstände befinden sich nicht mehr an ihrem gewohnten Platz und vertraute Räume verändern sich.",
     quote: "\"Können Sie dem, was Sie sehen, wirklich vertrauen?\"",
-    p4: "Je mehr du über Dalton und seine Familie erfährst, desto schwieriger wird es, zwischen Wirklichkeit und deiner eigenen Wahrnehmung zu unterscheiden."
+    p4: "Je tiefer Sie in die Geschichte der Familie Adams eintauchen, desto schwieriger wird es, zwischen Wirklichkeit und Ihrer eigenen Wahrnehmung zu unterscheiden."
   },
   about: {
-    title: "Über das Spiel",
-    titleHighlight: "",
+    title: "Eine vertraute Welt.",
+    titleHighlight: "Unbekannte Regeln.",
     envDescription: "Erkunden Sie detailreich gestaltete Umgebungen, die sich im Laufe der Geschichte verändern. Orte, die einst sicher wirkten, werden allmählich zu einer Quelle des Unbehagens. Scheinbar alltägliche Details können wichtige Zusammenhänge verbergen.",
     gameplayTitle: "Gameplay",
     gameplayPoints: [
@@ -71,6 +71,7 @@ export const deContent: Content = {
   },
   crowdfunding: {
     bank: {
+      "chooseTier": "Belohnungen für deine Unterstützung",
       "currencyNotice": "Prüfe bei Auslandsüberweisungen Wechselkurs und Bankgebühren. Der Betrag muss in CZK gutgeschrieben werden.",
       "tierLabel": "Unterstützungsstufe",
       "availabilityNotice": "Verfügbarkeit per E-Mail bestätigen",

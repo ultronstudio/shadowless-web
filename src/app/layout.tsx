@@ -30,11 +30,11 @@ export default async function RootLayout({
   const lang = resolveLanguage(headerList.get("accept-language"));
 
   return (
-    <html suppressHydrationWarning lang={lang} className={`${cinzel.variable} ${martel.variable}`}>
+    <html suppressHydrationWarning lang={lang} className={`${cinzel.variable} ${martel.variable} scroll-smooth`}>
       <head>
         <link rel="icon" href="/assets/img/icon.png" />
       </head>
-      <body className="bg-void text-zinc-200 selection:bg-blood selection:text-white min-h-screen overflow-x-hidden font-sans">
+      <body className="bg-void text-zinc-200 selection:bg-blood selection:text-white min-h-screen overflow-x-hidden font-body">
         <RootLayoutClient initialLang={lang}>{children}</RootLayoutClient>
       </body>
     </html>
