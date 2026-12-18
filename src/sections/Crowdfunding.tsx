@@ -3,6 +3,7 @@
 /* eslint-disable react-hooks/set-state-in-effect */
 import { useEffect, useState } from "react";
 import PaymentQr from "@/components/PaymentQr";
+import StretchGoalCard from "@/components/StretchGoalCard";
 import Link from "next/link";
 import { useLanguageContext } from "@/context/LanguageContext";
 import { SUPPORT_ACCOUNT, SUPPORT_GOAL_CZK, type SupportTierId } from "@/constants/support";
@@ -205,6 +206,19 @@ export default function Crowdfunding({ content }: { content: Content["crowdfundi
           )}
         </div>
 
+        {/* First Milestone highlight */}
+        <div className="mt-8 mb-12 border border-blood/40 bg-blood/5 p-6 md:p-8 relative">
+            <div className="absolute top-0 left-0 w-1 h-full bg-blood"></div>
+            <div className="pl-4">
+                <p className="text-xs uppercase tracking-[0.3em] text-blood mb-2">{content.firstMilestone.title}</p>
+                <p className="font-serif text-2xl md:text-3xl text-white mb-3">
+                    {money(content.firstMilestone.amount)}
+                </p>
+                <p className="text-zinc-300 text-sm leading-relaxed mb-2">{content.firstMilestone.description}</p>
+                <p className="text-zinc-500 text-xs italic">{content.firstMilestone.note}</p>
+            </div>
+        </div>
+
         <div className="grid gap-8 md:grid-cols-2 mt-12">
           <div>
             <h3 className="font-serif text-xl text-white mb-4 border-l-4 border-blood pl-4">{content.developerTitle}</h3>
@@ -218,17 +232,22 @@ export default function Crowdfunding({ content }: { content: Content["crowdfundi
             </ul>
           </div>
         </div>
-        <details className="border border-zinc-800 mt-8 p-6">
-          <summary className="cursor-pointer text-white font-serif text-lg">{content.stretchGoalsTitle}</summary>
-          <ul className="mt-4 divide-y divide-zinc-800">
-            {content.stretchGoals.map((goal) => (
-              <li key={goal.amount} className="py-4">
-                <p className="text-white font-serif">{goal.title} · {money(goal.amount)}</p>
-                <p className="text-sm text-zinc-400 mt-1">{goal.description}</p>
-              </li>
-            ))}
-          </ul>
-        </details>
+        {/* Stretch Goals */}
+        <div className="mt-12 mb-24">
+            <h3 className="font-serif text-3xl text-white mb-10 text-center uppercase tracking-widest">{content.stretchGoalsTitle}</h3>
+            <div className="grid gap-6">
+                {content.stretchGoals.map((goal) => {
+                    const isUnlocked = HISTORY_RECONCILED && totals.totalCzk >= goal.amount;
+                    return (
+                        <StretchGoalCard
+                            key={goal.amount}
+                            goal={goal}
+                            isUnlocked={isUnlocked}
+                        />
+                    );
+                })}
+            </div>
+        </div>
         <p className="mt-8 text-zinc-400 text-sm leading-relaxed">{content.fairWarning}</p>
       </div>
     </section>
