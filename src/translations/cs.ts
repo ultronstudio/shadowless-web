@@ -5,68 +5,68 @@ export const csContent: Content = {
   nav: {
     story: "Příběh",
     game: "Hra",
-    campaign: "Kampaň",
+    campaign: "Podpora",
     gallery: "Galerie",
     steam: "Steam"
   },
   hero: {
-    subtitle: "Český psychologický horor",
-    quote: "\"Český psychologický horor o vině, tichu a domě, který nezapomíná.\"",
-    pitch: "Pomozte financovat první produkční fázi hry: anglický voice-over, zvuk, hratelnou ukázku a přípravu na Steam. Shadowless je nezávislý solo projekt a každá podpora posouvá hru blíž k dokončení.",
-    wishlist: "Přidat do seznamu přání",
-    support: "Podpořit přímo",
+    subtitle: "Příběhový psychologický horor z pohledu první osoby",
+    quote: "\"Některým věcem nelze uniknout pouhým zavřením dveří.\"",
+    pitch: "Nový začátek jedné rodiny se postupně mění v noční můru. Prozkoumávejte proměnlivé prostředí, řešte hádanky a odhalte pravdu skrytou za zdánlivě obyčejným životem. Hra je ve vývoji — plánované vydání ve 4. čtvrtletí 2030.",
+    wishlist: "Přidat do seznamu přání na Steamu",
+    support: "Podpořit vývoj",
     supportStartovac: "Podpořit přes Startovač"
   },
   lore: {
     label: "Příběh",
-    title: "Daltona Adamse",
-    p1: "Shadowless není o domě, kde straší. Je o mysli, která zapomněla, jak utéct.",
-    p2: "Hraješ za Daltona Adamse. Muže, který utíká před ozvěnou vlastního života. Přestěhování do tiché české vesnice mělo být vysvobozením, ale ticho je tu příliš hlasité. Po nehodě Lucy a Ethanově... proměně... už Dalton není nikdy sám.",
-    p3: "Dům naslouchá. Dýchá. A pamatuje si věci, které jsi chtěl navždy pohřbít.",
-    quote: "\"Svírají tě stěny, nebo se tvá mysl rozpíná do prázdnoty? V tomto domě je příčetnost vyčerpatelný zdroj.\"",
-    p4: "Postav se tomu, co se krčí v koutě tvého zorného pole. Ale pamatuj: poznat pravdu může být horší než zešílet."
+    title: "Rodina Adamsových",
+    p1: "Dalton Adams se svou manželkou Lucy a synem Ethanem přijíždí do nového domova.",
+    p2: "Dalton Adams se svou manželkou Lucy a synem Ethanem přijíždí do nového domova. Nový dům představuje příležitost začít znovu a vytvořit si společné vzpomínky.",
+    p3: "Zpočátku se zdá být všechno v pořádku. Postupně se však objevují drobné nesrovnalosti. Předměty nejsou tam, kde by měly být, a známé prostory se mění.",
+    quote: "\"Můžete vůbec důvěřovat tomu, co vidíte?\"",
+    p4: "Čím hlouběji se ponoříte do příběhu rodiny Adamsových, tím obtížnější bude rozlišovat mezi skutečností a vlastními představami."
   },
   about: {
-    title: "Labyrint",
-    titleHighlight: "podvědomí",
-    envDescription: "Dům Adamsových je nepřátelský organismus. Díky Unreal Engine 5 je každý stín vypočítaný, každé vrznutí je varování. Půdorys se mění, když se nedíváš. Od dusivého podkroví po sklep, který nemá dno – prostředí reaguje na tvůj rozpadající se psychický stav.",
-    gameplayTitle: "Přežití",
+    title: "Známý svět.",
+    titleHighlight: "Neznámá pravidla.",
+    envDescription: "Prozkoumávejte detailně zpracované prostředí, které se proměňuje společně s vývojem příběhu. Místa, která zpočátku působí bezpečně, se postupně stávají zdrojem neklidu. Za zdánlivě obyčejnými detaily se mohou skrývat významné souvislosti.",
+    gameplayTitle: "Hratelnost",
     gameplayPoints: [
-      "Absolutní bezmoc. Žádné zbraně. Žádný boj. Tvá jediná obrana je útěk, úkryt nebo modlitba.",
-      "Střípky pravdy. Skládej tragédii dohromady pomocí environmentálního vyprávění. Dům zná odpovědi.",
-      "Ne-euklidovské hádanky. Logika zde neplatí. Manipuluj s realitou, která se ti rozpadá pod rukama."
+      "Průzkum a interakce s prostředím. Pozorujte, prozkoumávejte a řešte hádanky.",
+      "Bez bojového systému. Neznámým hrozbám budete čelit bez ozbrojené obrany.",
+      "Rozhodnutí s příběhovými důsledky. Objevujte volitelné události a různá zakončení příběhu."
     ],
     features: [
       {
-        title: "Psychologický teror",
-        description: "Žádné laciné lekačky. Jen hutná atmosféra, která v tobě zůstane dlouho po vypnutí hry.",
+        title: "Psychologický horor",
+        description: "Pomalé budování napětí, nejistota a emocionální vztah k postavám.",
         icon: "brain"
       },
       {
         title: "Nespolehlivá realita",
-        description: "Pohnula se ta figurína? Byly ty dveře tamhle? Nevěř ničemu. Ani vlastním očím.",
+        description: "Proměny známého prostředí narušují důvěru ve vlastní vnímání.",
         icon: "eye"
       },
       {
-        title: "Fotorealistický děs",
-        description: "Technologie Lumen a Nanite přináší vizuál, díky kterému je hrůza nepříjemně hmatatelná.",
+        title: "Příběh a rozhodnutí",
+        description: "Vaše jednání může ovlivnit průběh příběhu a jeho zakončení.",
         icon: "monitor"
       },
       {
-        title: "Reaktivní audio",
-        description: "Systém Metasounds vytváří zvukovou kulisu, kde je ticho hlasitější než křik.",
+        title: "Zvuk a atmosféra",
+        description: "Zvukový design, světlo a záměrné ticho pomáhají budovat pocit neklidu.",
         icon: "home"
       }
     ]
   },
   gallery: {
-    title: "Galerie úzkosti",
-    subtitle: "Vizuální důkazy úpadku",
+    title: "Galerie",
+    subtitle: "Obrazové materiály z vývoje. Vizuální podoba hry se může měnit.",
     items: [
-      { title: "Ložnice", desc: "Místo, které kdysi vítalo. Teď varuje." },
-      { title: "Předsíň", desc: "Některé schody vedou jen dolů." },
-      { title: "Obývací pokoj", desc: "Vzpomínky zachované v prachu a lítosti." },
-      { title: "Koupelna", desc: "Cokoliv se tu stalo, modlitba to nebyla." }
+      { title: "Ložnice", desc: "Ukázka prostředí domu." },
+      { title: "Předsíň", desc: "Ukázka atmosféry interiéru." },
+      { title: "Obývací pokoj", desc: "Ukázka obytných prostor." },
+      { title: "Koupelna", desc: "Ukázka zpracování prostředí." }
     ]
   },
   crowdfunding: {
@@ -84,8 +84,8 @@ export const csContent: Content = {
     developerTitle: "Vývojář",
     developerName: "Petr Vurm",
     developerRole: "Samostatný vývojář",
-    developerBio: "Jsem Petr. Student, vývojář, fanatik do hororu. Nechci jen vyrobit hru. Chci vám vytvořit jizvu na psychice. Shadowless je moje vize toho, co se stane, když v hlavě zhasne světlo.",
-    developerQuote: "\"Pomozte mi vybudovat noční můru, kterou budeme sdílet.\"",
+    developerBio: "Jsem Petr Vurm, nezávislý vývojář hry Shadowless. Projekt vytvářím samostatně v Unreal Engine 5 s vlastním modulárním frameworkem PVX. Mým cílem je vytvořit psychologický horor založený na příběhu, atmosféře a vztahu hráče k postavám.",
+    developerQuote: "\"Chci vytvořit horor, jehož příběh v hráči zůstane i po dohrání.\"",
     breakdownTitle: "Jak jsou prostředky využity",
     breakdown: {
       dev: "Základní vývoj",

@@ -5,68 +5,68 @@ export const deContent: Content = {
   nav: {
     story: "Geschichte",
     game: "Spiel",
-    campaign: "Kampagne",
+    campaign: "Unterstützen",
     gallery: "Galerie",
     steam: "Steam"
   },
   hero: {
-    subtitle: "Tschechischer psychologischer Horror",
-    quote: "\"Ein tschechischer psychologischer Horror über Schuld, Stille und ein Haus, das niemals vergisst.\"",
-    pitch: "Hilf dabei, die erste Produktionsphase zu finanzieren: englische Vertonung, Sound, ein spielbares Demo und die Steam-Vorbereitung. Shadowless ist ein unabhängiges Solo-Projekt — jede Unterstützung bringt das Spiel dem Abschluss näher.",
-    wishlist: "Auf die Wunschliste",
-    support: "Direkt unterstützen",
+    subtitle: "Storyorientierter Psychohorror aus der Ego-Perspektive",
+    quote: "\"Manchen Dingen kann man nicht entkommen, indem man einfach eine Tür schließt.\"",
+    pitch: "Der Neuanfang einer Familie wird langsam zum Albtraum. Erkunden Sie wandelbare Umgebungen, lösen Sie Rätsel und enthüllen Sie die Wahrheit hinter einem scheinbar gewöhnlichen Leben. In Entwicklung – geplante Veröffentlichung: 4. Quartal 2030.",
+    wishlist: "Auf die Steam-Wunschliste",
+    support: "Entwicklung unterstützen",
     supportStartovac: "Über Startovač unterstützen"
   },
   lore: {
-    label: "Die Erzählung",
-    title: "Dalton Adams",
-    p1: "Shadowless ist keine Geschichte über ein Spukhaus. Es ist die Obduktion einer Seele.",
-    p2: "Du bist Dalton Adams. Ein Mann auf der Flucht vor dem Echo eines Lebens, das nicht mehr existiert. Der Umzug in ein abgelegenes tschechisches Dorf sollte ein Neuanfang sein, doch die Stille hier wiegt schwer. Nach Lucys Unfall und Ethans ... Veränderung ... ist Isolation nicht mehr nur körperlich.",
-    p3: "Das Haus hört zu. Es atmet. Und es erinnert sich an Dinge, die du vergessen wolltest.",
-    quote: "\"Kommen die Wände näher, oder dehnt sich dein Verstand in die Leere aus? In diesem Haus ist geistige Gesundheit eine begrenzte Ressource.\"",
-    p4: "Stell dich dem, was in den Augenwinkeln lauert. Aber denk daran: Die Wahrheit zu erkennen, könnte schlimmer sein als der Wahnsinn selbst."
+    label: "Geschichte",
+    title: "Die Familie Adams",
+    p1: "Dalton Adams zieht mit seiner Frau Lucy und seinem Sohn Ethan in ein neues Zuhause.",
+    p2: "Dalton Adams zieht gemeinsam mit seiner Frau Lucy und seinem Sohn Ethan in ein neues Zuhause. Es ist eine Gelegenheit, neu anzufangen und gemeinsame Erinnerungen zu schaffen.",
+    p3: "Zunächst scheint alles normal zu sein. Doch nach und nach treten kleine Unstimmigkeiten auf. Gegenstände befinden sich nicht mehr an ihrem gewohnten Platz und vertraute Räume verändern sich.",
+    quote: "\"Können Sie dem, was Sie sehen, wirklich vertrauen?\"",
+    p4: "Je tiefer Sie in die Geschichte der Familie Adams eintauchen, desto schwieriger wird es, zwischen Wirklichkeit und Ihrer eigenen Wahrnehmung zu unterscheiden."
   },
   about: {
-    title: "Labyrinth des",
-    titleHighlight: "Unterbewusstseins",
-    envDescription: "Das Haus der Adams ist ein feindlicher Organismus. Angetrieben von Unreal Engine 5 ist jeder Schatten berechnet, jedes Knarren eine Warnung. Der Grundriss verschiebt sich, sobald du nicht hinsiehst. Vom erstickenden Dachboden bis zum bodenlosen Keller spiegelt die Umgebung Daltons zerfallende Psyche wider.",
-    gameplayTitle: "Überleben",
+    title: "Eine vertraute Welt.",
+    titleHighlight: "Unbekannte Regeln.",
+    envDescription: "Erkunden Sie detailreich gestaltete Umgebungen, die sich im Laufe der Geschichte verändern. Orte, die einst sicher wirkten, werden allmählich zu einer Quelle des Unbehagens. Scheinbar alltägliche Details können wichtige Zusammenhänge verbergen.",
+    gameplayTitle: "Gameplay",
     gameplayPoints: [
-      "Totale Hilflosigkeit. Keine Waffen. Kein Kampf. Deine einzige Verteidigung ist Laufen, Verstecken oder Beten.",
-      "Fragmente der Wahrheit. Setze die Tragödie über Environmental Storytelling zusammen. Das Haus kennt die Antworten.",
-      "Nicht-euklidische Rätsel. Logik gilt hier nicht. Manipuliere eine Realität, die permanent zerbricht."
+      "Erkundung und Interaktion mit der Umgebung. Beobachten, untersuchen und lösen Sie Rätsel.",
+      "Kein Kampfsystem. Stellen Sie sich unbekannten Bedrohungen ohne Waffen zur Verteidigung.",
+      "Entscheidungen mit erzählerischen Konsequenzen. Entdecken Sie optionale Ereignisse und verschiedene Enden."
     ],
     features: [
       {
-        title: "Psychologischer Terror",
-        description: "Keine billigen Jump-Scares. Nur eine erstickende Atmosphäre, die lange nach dem Spiel bleibt.",
+        title: "Psychologischer Horror",
+        description: "Langsam zunehmende Spannung, Unsicherheit und eine emotionale Verbindung zu den Charakteren.",
         icon: "brain"
       },
       {
         title: "Unzuverlässige Realität",
-        description: "Hat sich die Puppe bewegt? War die Tür vorher da? Traue nichts – nicht einmal deinen Augen.",
+        description: "Veränderungen vertrauter Räume erschüttern das Vertrauen in die eigene Wahrnehmung.",
         icon: "eye"
       },
       {
-        title: "Next-Gen Grauen",
-        description: "Lumen- und Nanite-Technologie liefert Fotorealismus, der den Horror unangenehm greifbar macht.",
+        title: "Geschichte und Entscheidungen",
+        description: "Ihre Handlungen können den Verlauf und das Ende der Geschichte beeinflussen.",
         icon: "monitor"
       },
       {
-        title: "Reaktives Audio",
-        description: "Metasounds erschaffen eine Klanglandschaft, in der Stille lauter ist als ein Schrei.",
+        title: "Sound und Atmosphäre",
+        description: "Sounddesign, Licht und gezielte Stille erzeugen ein Gefühl des Unbehagens.",
         icon: "home"
       }
     ]
   },
   gallery: {
-    title: "Galerie der Angst",
-    subtitle: "Visuelle Beweise des Verfalls",
+    title: "Galerie",
+    subtitle: "Bildmaterial aus der Entwicklung. Die visuelle Gestaltung des Spiels kann sich ändern.",
     items: [
-      { title: "Schlafzimmer", desc: "Ein Ort, der einst willkommen hieß. Jetzt warnt." },
-      { title: "Flur", desc: "Manche Treppen führen nur nach unten." },
-      { title: "Wohnzimmer", desc: "Erinnerungen, konserviert in Staub und Reue." },
-      { title: "Badezimmer", desc: "Was auch immer hier passiert ist, es war kein Gebet." }
+      { title: "Schlafzimmer", desc: "Ein Einblick in die Umgebung des Hauses." },
+      { title: "Flur", desc: "Ein Einblick in die Atmosphäre des Innenraums." },
+      { title: "Wohnzimmer", desc: "Ein Einblick in die Wohnräume." },
+      { title: "Badezimmer", desc: "Ein Einblick in die Umgebungsgestaltung." }
     ]
   },
   crowdfunding: {
@@ -84,8 +84,8 @@ export const deContent: Content = {
     developerTitle: "Der Entwickler",
     developerName: "Petr Vurm",
     developerRole: "Einzelentwickler",
-    developerBio: "Ich bin Petr. Schüler, Entwickler, Horror-Fanatiker. Ich will nicht nur ein Spiel machen – ich will eine Narbe auf deiner Psyche hinterlassen. Shadowless ist meine Vision davon, was geschieht, wenn im Kopf das Licht erlischt.",
-    developerQuote: "\"Hilf mir, einen Albtraum zu bauen, den wir alle teilen können.\"",
+    developerBio: "Ich bin Petr Vurm, der unabhängige Entwickler von Shadowless. Ich entwickle das Spiel allein in Unreal Engine 5 mit meinem eigenen modularen PVX-Framework. Mein Ziel ist ein psychologisches Horrorspiel, das von Geschichte, Atmosphäre und der Verbindung zu den Charakteren lebt.",
+    developerQuote: "\"Ich möchte ein Horrorspiel schaffen, dessen Geschichte nach dem Abspann noch lange im Gedächtnis bleibt.\"",
     breakdownTitle: "Wie die Mittel verwendet werden",
     breakdown: {
       dev: "Grundlegende Entwicklung",

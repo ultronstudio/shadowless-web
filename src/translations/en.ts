@@ -5,68 +5,68 @@ export const enContent: Content = {
   nav: {
     story: "The Story",
     game: "Game",
-    campaign: "Crowdfunding",
+    campaign: "Support",
     gallery: "Gallery",
     steam: "Steam"
   },
   hero: {
-    subtitle: "Czech Psychological Horror",
-    quote: "\"A Czech psychological horror about guilt, silence, and a house that never forgets.\"",
-    pitch: "Help fund the first production phase: English voice-over, sound design, a playable demo, and Steam preparation. Shadowless is an independent solo project — every contribution brings the game closer to completion.",
-    wishlist: "Add to Wishlist",
-    support: "Support Directly",
+    subtitle: "Story-driven first-person psychological horror",
+    quote: "\"Some things cannot be escaped simply by closing a door.\"",
+    pitch: "A family's fresh start slowly turns into a nightmare. Explore ever-changing environments, solve puzzles, and uncover the truth hidden beneath a seemingly ordinary life. In development — planned release: Q4 2030.",
+    wishlist: "Add to Wishlist on Steam",
+    support: "Support Development",
     supportStartovac: "Support via Startovač"
   },
   lore: {
-    label: "The Narrative",
-    title: "Dalton Adams",
-    p1: "Shadowless doesn't just haunt a house. It dissects a soul.",
-    p2: "You are Dalton Adams. A man trying to outrun the echoes of a life that no longer exists. The move to a secluded Czech village was supposed to be a fresh start, but the silence here is heavy. After Lucy's accident and Ethan's... change... the isolation isn't just physical.",
-    p3: "The house listens. It breathes. And it remembers things you want to forget.",
-    quote: "\"Are the walls closing in, or is your mind expanding to fill the void? In this house, sanity is a finite resource.\"",
-    p4: "Face what lurks in the corners of your vision. But remember: realizing the truth might be worse than the madness itself."
+    label: "The Story",
+    title: "The Adams Family",
+    p1: "Dalton Adams arrives at a new home with his wife, Lucy, and their son, Ethan.",
+    p2: "Dalton Adams arrives at his new home with his wife, Lucy, and their son, Ethan. It is an opportunity to start over and create new memories together.",
+    p3: "At first, everything seems normal. Gradually, subtle inconsistencies begin to emerge. Objects are not where they should be, and familiar spaces change.",
+    quote: "\"Can you really trust what you see?\"",
+    p4: "The deeper you delve into the story of the Adams family, the harder it becomes to distinguish reality from your own perceptions."
   },
   about: {
-    title: "Labyrinth of the",
-    titleHighlight: "Subconscious",
-    envDescription: "The Adams' residence is a hostile organism. Powered by Unreal Engine 5, every shadow is calculated, every creak is a warning. The layout shifts when you aren't looking. From the suffocating attic to the basement that feels miles deep, the environment reflects Dalton's fracturing psyche.",
-    gameplayTitle: "Survival",
+    title: "A Familiar World.",
+    titleHighlight: "Unfamiliar Rules.",
+    envDescription: "Explore richly detailed environments that evolve with the story. Places that once felt safe gradually become sources of unease. Seemingly ordinary details may conceal important connections.",
+    gameplayTitle: "Gameplay",
     gameplayPoints: [
-      "Total Helplessness. No weapons. No combat. Your only defense is to run, hide, or pray.",
-      "Fragments of Truth. Piece together the tragedy through environmental storytelling. The house holds the answers.",
-      "Non-Euclidean Puzzles. Logic doesn't apply here. Manipulate a reality that is constantly breaking down."
+      "Explore and interact with the environment. Observe, investigate, and solve puzzles.",
+      "No combat system. Face unknown threats without weapons to defend yourself.",
+      "Decisions with narrative consequences. Discover optional events and multiple story endings."
     ],
     features: [
       {
-        title: "Psychological Terror",
-        description: "No cheap jump scares. Just a suffocating atmosphere that lingers long after you quit.",
+        title: "Psychological Horror",
+        description: "Slow-building tension, uncertainty, and an emotional connection to the characters.",
         icon: "brain"
       },
       {
         title: "Unreliable Reality",
-        description: "Did that mannequin move? Was that door there before? Trust nothing, not even your eyes.",
+        description: "Changes to familiar spaces undermine your trust in your own perception.",
         icon: "eye"
       },
       {
-        title: "Next-Gen Visceral",
-        description: "Lumen & Nanite technology delivers photorealism that makes the horror uncomfortably tangible.",
+        title: "Story and Choices",
+        description: "Your actions may influence the course of the story and its ending.",
         icon: "monitor"
       },
       {
-        title: "Reactive Audio",
-        description: "Metasounds creating a soundscape where silence is louder than a scream.",
+        title: "Sound and Atmosphere",
+        description: "Sound design, lighting, and deliberate silence help build unease.",
         icon: "home"
       }
     ]
   },
   gallery: {
-    title: "Gallery of Dread",
-    subtitle: "Visual evidence of the decline",
+    title: "Gallery",
+    subtitle: "Visual materials from development. The game's visual presentation may change.",
     items: [
-      { title: "Bedroom", desc: "A place that once welcomed. Now warns." },
-      { title: "Hallway", desc: "Some stairs lead only down." },
-      { title: "Living Room", desc: "Memories preserved in dust and regret." },
-      { title: "Bathroom", desc: "Whatever happened here, it wasn't prayer." }
+      { title: "Bedroom", desc: "A look at the house's environment." },
+      { title: "Hallway", desc: "A look at the atmosphere of the interior." },
+      { title: "Living Room", desc: "A look at the living spaces." },
+      { title: "Bathroom", desc: "A look at the environment design." }
     ]
   },
   crowdfunding: {
@@ -84,8 +84,8 @@ export const enContent: Content = {
     developerTitle: "The Developer",
     developerName: "Petr Vurm",
     developerRole: "Solo Developer",
-    developerBio: "I am Petr. A student, a developer, a horror enthusiast. I don't just want to make a game; I want to create a scar on your psyche. Shadowless is my vision of what happens when the lights go out inside your head.",
-    developerQuote: "\"Help me build a nightmare we can all share.\"",
+    developerBio: "I'm Petr Vurm, the independent developer behind Shadowless. I'm developing the game solo in Unreal Engine 5 with my own modular PVX framework. My goal is to create psychological horror driven by story, atmosphere, and the player's connection to the characters.",
+    developerQuote: "\"I want to create a horror game whose story stays with the player long after the credits.\"",
     breakdownTitle: "How Funds Are Used",
     breakdown: {
       dev: "Core Development",

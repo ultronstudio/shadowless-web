@@ -21,10 +21,10 @@ export const BASE_META: Record<Language, BaseMeta> = {
   en: {
     siteTitle: "Shadowless",
     description:
-      "Shadowless is an independent Czech psychological horror game in development. Support the campaign directly or via Startovač, explore the story, and help bring the voice-over and playable demo to life.",
+      "Shadowless is a Czech story-driven, first-person psychological horror game. Explore changing environments, solve puzzles, and add the game to your Steam wishlist.",
     keywords: [
-      "Shadowless", "psychological horror", "indie game", "crowdfunding",
-      "voice-over", "Steam", "playable demo", "Petr Vurm", "Czech horror"
+      "Shadowless", "psychological horror", "indie game", "first-person",
+      "story-driven", "Steam", "puzzles", "Petr Vurm", "Czech horror"
     ],
     locale: "en_US",
     openGraphAlt: "Shadowless — Czech psychological horror in development",
@@ -32,10 +32,10 @@ export const BASE_META: Record<Language, BaseMeta> = {
   cs: {
     siteTitle: "Shadowless",
     description:
-      "Shadowless je nezávislý český psychologický horor ve vývoji. Podpořte projekt přímo na webu nebo přes Startovač a pomozte financovat anglický voice-over, zvukový design a hratelnou ukázku.",
+      "Shadowless je český příběhový psychologický horor z pohledu první osoby. Prozkoumávejte proměnlivé prostředí, řešte hádanky a přidejte si hru do seznamu přání na Steamu.",
     keywords: [
-      "Shadowless", "psychologický horor", "indie hra", "crowdfunding",
-      "voice-over", "dabing", "Steam", "hratelná ukázka", "Petr Vurm"
+      "Shadowless", "psychologický horor", "indie hra", "příběhová hra",
+      "průzkum", "hádanky", "Steam", "Petr Vurm"
     ],
     locale: "cs_CZ",
     openGraphAlt: "Shadowless — český psychologický horor ve vývoji",
@@ -43,10 +43,10 @@ export const BASE_META: Record<Language, BaseMeta> = {
   de: {
     siteTitle: "Shadowless",
     description:
-      "Shadowless ist ein unabhängiges tschechisches Psycho-Horror-Spiel in Entwicklung. Unterstütze das Projekt direkt oder über Startovač und hilf, die englische Vertonung und ein spielbares Demo zu finanzieren.",
+      "Shadowless ist ein tschechisches storyorientiertes Psychohorrorspiel aus der Ego-Perspektive. Erkunden Sie wandelbare Räume, lösen Sie Rätsel und setzen Sie das Spiel auf Ihre Steam-Wunschliste.",
     keywords: [
-      "Shadowless", "psychologischer Horror", "Indie-Spiel", "Crowdfunding",
-      "Vertonung", "Steam", "spielbares Demo", "Petr Vurm", "tschechischer Horror"
+      "Shadowless", "psychologischer Horror", "Indie-Spiel", "Ego-Perspektive",
+      "Story", "Steam", "Rätsel", "Petr Vurm", "tschechischer Horror"
     ],
     locale: "de_DE",
     openGraphAlt: "Shadowless — tschechischer Psycho-Horror in Entwicklung",
@@ -56,19 +56,19 @@ export const BASE_META: Record<Language, BaseMeta> = {
 export const PAGE_META: Record<"home" | "terms" | "thankYou" | "privacy", Record<Language, PageMeta>> = {
   home: {
     en: {
-      title: "Shadowless — Czech Psychological Horror",
+      title: "Shadowless — Story-Driven Psychological Horror",
       description:
-        "Support the first production phase of Shadowless: English voice-over, sound design, a playable demo, and Steam preparation. This is the official crowdfunding page for the independent solo project.",
+        "Shadowless is a Czech story-driven, first-person psychological horror game. Explore changing environments, solve puzzles, and add the game to your Steam wishlist.",
     },
     cs: {
-      title: "Shadowless — Český psychologický horor",
+      title: "Shadowless — Příběhový psychologický horor",
       description:
-        "Podpořte první produkční fázi Shadowless: anglický voice-over, zvuk, hratelnou ukázku a přípravu na Steam. Vlastní web je hlavní místo podpory tohoto nezávislého solo projektu.",
+        "Shadowless je český příběhový psychologický horor z pohledu první osoby. Prozkoumávejte proměnlivé prostředí, řešte hádanky a přidejte si hru do seznamu přání na Steamu.",
     },
     de: {
-      title: "Shadowless — Tschechischer psychologischer Horror",
+      title: "Shadowless — Storyorientierter psychologischer Horror",
       description:
-        "Unterstütze die erste Produktionsphase von Shadowless: englische Vertonung, Sound, ein spielbares Demo und Steam-Vorbereitung. Die offizielle Crowdfunding-Seite des unabhängigen Solo-Projekts.",
+        "Shadowless ist ein tschechisches storyorientiertes Psychohorrorspiel aus der Ego-Perspektive. Erkunden Sie wandelbare Räume, lösen Sie Rätsel und setzen Sie das Spiel auf Ihre Steam-Wunschliste.",
     },
   },
   terms: {

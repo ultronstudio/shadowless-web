@@ -173,6 +173,7 @@ export default function HomePageClient({ initialStats, initialTierCounts }: Home
         <Hero content={resolvedContent.hero} />
         <Lore content={resolvedContent.lore} />
         <About content={resolvedContent.about} />
+        <Gallery content={resolvedContent.gallery} />
         <Crowdfunding
           content={resolvedContent.crowdfunding}
           stats={displayedStats}
@@ -180,7 +181,6 @@ export default function HomePageClient({ initialStats, initialTierCounts }: Home
           onDonate={handleDonate}
           tierAvailability={tierCounts}
         />
-        <Gallery content={resolvedContent.gallery} />
       </main>
     </div>
   );
