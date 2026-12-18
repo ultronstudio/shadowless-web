@@ -28,8 +28,8 @@ function resolvePageKey(pathname: string): PageKey {
         return "terms";
     }
 
-    if (pathname.startsWith("/thank-you")) {
-        return "thankYou";
+    if (pathname.startsWith("/privacy")) {
+        return "privacy";
     }
 
     return FALLBACK_PAGE;

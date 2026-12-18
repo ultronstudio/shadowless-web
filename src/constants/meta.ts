@@ -53,7 +53,7 @@ export const BASE_META: Record<Language, BaseMeta> = {
   },
 };
 
-export const PAGE_META: Record<"home" | "terms" | "thankYou" | "privacy", Record<Language, PageMeta>> = {
+export const PAGE_META: Record<"home" | "terms" | "privacy", Record<Language, PageMeta>> = {
   home: {
     en: {
       title: "Shadowless — Story-Driven Psychological Horror",
@@ -75,34 +75,17 @@ export const PAGE_META: Record<"home" | "terms" | "thankYou" | "privacy", Record
     en: {
       title: "Terms & Conditions — Shadowless",
       description:
-        "Read the Shadowless crowdfunding terms covering non-refundable pledges, digital reward fulfilment, and contact details for creator Petr Vurm (IČ 21180164).",
+        "Read the Shadowless crowdfunding terms covering bank transfers, digital rewards and contact details for the creator.",
     },
     cs: {
       title: "Všeobecné obchodní podmínky — Shadowless",
       description:
-        "Přečtěte si obchodní podmínky kampaně Shadowless – nevratnost příspěvků, dodání digitálních odměn a kontaktní údaje na Petra Vurma (IČ 21180164).",
+        "Přečtěte si podmínky podpory Shadowless – bankovní převody, digitální odměny a kontakt na vývojáře.",
     },
     de: {
       title: "AGB — Shadowless",
       description:
-        "Lies die Shadowless-Kampagnenbedingungen – nicht erstattbare Beiträge, digitale Belohnungserfüllung und Kontaktdaten von Petr Vurm (IČ 21180164).",
-    },
-  },
-  thankYou: {
-    en: {
-      title: "Thank You — Shadowless",
-      description:
-        "Your Shadowless support has been recorded. Review your pledge details and return to the campaign whenever you are ready.",
-    },
-    cs: {
-      title: "Poděkování — Shadowless",
-      description:
-        "Váš příspěvek pro Shadowless byl zaznamenán. Podívejte se na detaily odměny a kdykoli se vraťte zpět na web.",
-    },
-    de: {
-      title: "Danke — Shadowless",
-      description:
-        "Deine Unterstützung für Shadowless wurde erfasst. Prüfe deine Belohnung und kehre jederzeit zur Kampagne zurück.",
+        "Lies die Shadowless-Kampagnenbedingungen zu Banküberweisungen, digitalen Belohnungen und Kontaktdaten des Entwicklers.",
     },
   },
   privacy: {

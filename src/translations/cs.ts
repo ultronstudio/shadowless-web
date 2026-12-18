@@ -1,4 +1,5 @@
 import { TIER_LIMITS } from "@/constants/tiers";
+import { SUPPORT_TIER_PRICES_CZK } from "@/constants/support";
 import type { Content } from "@/types";
 
 export const csContent: Content = {
@@ -14,8 +15,7 @@ export const csContent: Content = {
     quote: "\"Některým věcem nelze uniknout pouhým zavřením dveří.\"",
     pitch: "Nový začátek jedné rodiny se postupně mění v noční můru. Prozkoumávejte proměnlivé prostředí, řešte hádanky a odhalte pravdu skrytou za zdánlivě obyčejným životem. Hra je ve vývoji — plánované vydání ve 4. čtvrtletí 2030.",
     wishlist: "Přidat do seznamu přání na Steamu",
-    support: "Podpořit vývoj",
-    supportStartovac: "Podpořit přes Startovač"
+    support: "Podpořit vývoj"
   },
   lore: {
     label: "Příběh",
@@ -70,9 +70,35 @@ export const csContent: Content = {
     ]
   },
   crowdfunding: {
+    bank: {
+      "chooseTier": "Odměny za podporu",
+      "currencyNotice": "Všechny částky jsou v českých korunách (CZK). U zahraničního převodu ověřte kurz a poplatky své banky.",
+      "tierLabel": "Vyberte úroveň podpory",
+      "availabilityNotice": "Dostupnost limitované odměny potvrdíme e-mailem.",
+      "beforeTransfer": "Nejprve zašlete nezávaznou žádost e-mailem. Po potvrzení dostupnosti, částky a platební reference můžete poslat převod. Odměnu zaevidujeme až po připsání platby.",
+      "request": "Požádat o platební instrukce",
+      "emailFallback": "Pokud se e-mail neotevře, napište na",
+      "readTerms": "Před odesláním platby si přečtěte",
+      "terms": "obchodní podmínky",
+      "privacy": "zásady ochrany údajů",
+      "bankTitle": "Bankovní převod",
+      "paymentNote": "Platbu proveďte až po potvrzení e-mailem na následující účet. Web platby sám nezpracovává.",
+      "recipient": "Příjemce",
+      "account": "Číslo účtu (ČR)",
+      "amount": "Částka zvolené úrovně",
+      "copy": "Kopírovat",
+      "copied": "Zkopírováno.",
+      "copyFailed": "Údaj označte a zkopírujte ručně.",
+      "referenceNote": "Platební referenci dostanete e-mailem. Do zprávy pro příjemce neuvádějte citlivé údaje.",
+      "emailBody": "Dobrý den,\n\nmám zájem o podporu Shadowless v úrovni {tier} za {amount}. Prosím o potvrzení dostupnosti a platební instrukce.\n\nDěkuji.",
+      "progressTitle": "Potvrzené příspěvky",
+      "contributions": "příspěvků",
+      "historyPending": "Historické příspěvky se zatím ověřují. Celkový stav zveřejníme po jejich kontrole.",
+      "recorded": "Nově zaevidováno:",
+      "manualUpdates": "Příspěvky aktualizujeme ručně po kontrole bankovních plateb. Jména zveřejňujeme pouze se souhlasem."
+},
     title: "Podpořte projekt",
     intro: "Shadowless je nezávislý psychologický horor v aktivním vývoji. Příběh je napsaný, vize je jasná. Vaše podpora pomáhá financovat další produkční fázi a přivádí tuto hru k životu.",
-    primaryNote: "Tento web je hlavní místo podpory projektu Shadowless. Platba přes web přímo financuje vývoj hry. Alternativně můžete přispět přes Startovač — českou crowdfundingovou platformu. Obě cesty podporují stejný vývoj Shadowless.",
     funded: "Vybráno",
     statusLabel: {
       live: "AKTIVNÍ",
@@ -128,7 +154,7 @@ export const csContent: Content = {
       { amount: 60000, title: "První hlas stínů", description: "Casting, anglický voice-over test, zvukový směr a první veřejná prezentace." },
       { amount: 250000, title: "Hratelná ukázka", description: "První hratelný vertical slice zachycující klíčovou atmosféru a mechaniky hry." },
       { amount: 600000, title: "Anglický dabing pro demo", description: "Profesionální anglický voice-over pro hratelné demo — první postavy ožívají." },
-      { amount: 1200000, title: "Steam + veřejné demo", description: "Spuštění Steam stránky, vydání veřejného dema, první velká prezentace Shadowless." },
+      { amount: 1200000, title: "Steam + veřejné demo", description: "Vydání veřejného dema na Steamu a širší prezentace Shadowless." },
       { amount: 2400000, title: "Širší anglická produkce", description: "Rozšíření anglického dabingu a audio produkce na větší část hry." },
       { amount: 4800000, title: "Český profesionální dabing", description: "Profesionální český dabing — hra bude plně hratelná i v češtině." },
       { amount: 9600000, title: "Český dabing se známými hlasy", description: "Vyšší rozpočet umožní oslovit známé české dabéry a herce. Konkrétní jména nejsou garantována — záleží na uzavřených smlouvách v době produkce." }
@@ -147,51 +173,6 @@ export const csContent: Content = {
       }
     },
     modal: {
-      title: "Zvolte svou podporu",
-      recommendedLabel: "Doporučeno",
-      stepTitles: {
-        tier: "Vyberte úroveň",
-        details: "Vaše údaje",
-        card: "Platební metoda",
-        review: "Kontrola a potvrzení"
-      },
-      stepDescriptions: {
-        tier: "Zvolte příspěvek, který odpovídá vaší ochotě pomoct.",
-        details: "Napište nám, komu máme odměny doručit.",
-        card: "Zadejte údaje o kartě v zabezpečeném formuláři Stripe.",
-        review: "Před dokončením příspěvku potvrďte všechny údaje."
-      },
-      payBtn: "Dokončit podporu",
-      continueBtn: "Pokračovat",
-      reviewBtn: "Přejít na rekapitulaci",
-      processing: "Zpracovávám...",
-      successTitle: "Příspěvek přijat",
-      successMsg: "Děkujeme. Potvrzení dorazí na váš e-mail.",
-      closeBtn: "Zavřít",
-      backToTiers: "Zpět na výběr",
-      backToDetails: "Upravit údaje",
-      editDetails: "Změnit údaje",
-      editPayment: "Změnit způsob platby",
-      selectedTier: "Vybraná úroveň",
-      testCardNotice: "Použijte testovací kartu Stripe 4242 4242 4242 4242, libovolné budoucí datum expirace, CVC 123 a PSČ 12345.",
-      firstNameLabel: "Jméno",
-      lastNameLabel: "Příjmení",
-      emailLabel: "E-mail",
-      notesLabel: "Poznámky",
-      notesOptionalHint: "Volitelné.",
-      summaryHeading: "Finální rekapitulace",
-      summaryContact: "Kontakt",
-      summaryNotes: "Poznámky",
-      summaryAmount: "Celkem",
-      notesEmpty: "Bez doplňujících poznámek.",
-      consentTerms: "Přečetl/a jsem si obchodní podmínky a souhlasím s nimi.",
-      consentPrivacy: "Přečetl/a jsem si zásady zpracování osobních údajů a souhlasím s nimi.",
-      consentGameDev: "Beru na vědomí, že Shadowless je hra ve vývoji a digitální odměny budou doručovány postupně podle stavu vývoje.",
-      consentRequired: "Pro dokončení platby je nutné potvrdit všechna políčka.",
-      validation: {
-        required: "Toto pole je povinné.",
-        email: "Zadejte platný e-mail."
-      },
       availability: {
         available: "Zbývá {remaining} z {total}",
         soldOut: "Vyprodáno"
@@ -200,8 +181,8 @@ export const csContent: Content = {
         {
           id: "tier1",
           name: "Symbolická podpora",
-          price: 150,
-          currency: " Kč",
+          price: SUPPORT_TIER_PRICES_CZK.tier1,
+          currency: " CZK",
           rewards: ["Digitální poděkování", "Jméno na stránce podporovatelů webu"],
           limit: TIER_LIMITS["tier1"] ?? undefined,
           sold: 0
@@ -209,8 +190,8 @@ export const csContent: Content = {
         {
           id: "tier2",
           name: "Jméno v titulcích",
-          price: 300,
-          currency: " Kč",
+          price: SUPPORT_TIER_PRICES_CZK.tier2,
+          currency: " CZK",
           rewards: ["Všechny předchozí odměny", "Jméno v titulcích hry v sekci podporovatelů"],
           limit: TIER_LIMITS["tier2"] ?? undefined,
           sold: 0
@@ -218,8 +199,8 @@ export const csContent: Content = {
         {
           id: "tier3",
           name: "Digitální kopie hry",
-          price: 450,
-          currency: " Kč",
+          price: SUPPORT_TIER_PRICES_CZK.tier3,
+          currency: " CZK",
           rewards: ["Všechny předchozí odměny", "Digitální kopie Shadowless po vydání. Preferovaná platforma je Steam — konkrétní způsob doručení bude potvrzen podle pravidel distribuční platformy v době vydání."],
           limit: TIER_LIMITS["tier3"] ?? undefined,
           sold: 0
@@ -227,8 +208,8 @@ export const csContent: Content = {
         {
           id: "tier4",
           name: "Founder Pack",
-          price: 750,
-          currency: " Kč",
+          price: SUPPORT_TIER_PRICES_CZK.tier4,
+          currency: " CZK",
           rewards: ["Digitální kopie hry", "Soundtrack v digitální podobě", "Balíček tapet", "Jméno na stránce podporovatelů"],
           limit: TIER_LIMITS["tier4"] ?? undefined,
           sold: 0
@@ -236,8 +217,8 @@ export const csContent: Content = {
         {
           id: "tier5",
           name: "Hledač pravdy",
-          price: 1350,
-          currency: " Kč",
+          price: SUPPORT_TIER_PRICES_CZK.tier5,
+          currency: " CZK",
           rewards: ["Všechny předchozí odměny", "Digitální artbook", "Lore dokument v PDF", "Jméno v titulcích hry"],
           recommended: true,
           limit: TIER_LIMITS["tier5"] ?? undefined,
@@ -246,8 +227,8 @@ export const csContent: Content = {
         {
           id: "tier6",
           name: "Archivář",
-          price: 2250,
-          currency: " Kč",
+          price: SUPPORT_TIER_PRICES_CZK.tier6,
+          currency: " CZK",
           rewards: ["Všechny předchozí odměny", "Přístup k vývojovým novinkám a zákulisním materiálům", "Uzavřená komunita (po spuštění)"],
           limit: TIER_LIMITS["tier6"] ?? undefined,
           sold: 0
@@ -255,8 +236,8 @@ export const csContent: Content = {
         {
           id: "tier7",
           name: "Patron vývoje",
-          price: 4500,
-          currency: " Kč",
+          price: SUPPORT_TIER_PRICES_CZK.tier7,
+          currency: " CZK",
           rewards: ["Všechny předchozí odměny", "Přístup k testovací verzi, až bude připravena — termín závisí na stavu vývoje", "Výraznější poděkování v titulcích a na webu"],
           limit: TIER_LIMITS["tier7"] ?? undefined,
           sold: 0
@@ -264,8 +245,8 @@ export const csContent: Content = {
         {
           id: "tier8",
           name: "Patron hlasů",
-          price: 9000,
-          currency: " Kč",
+          price: SUPPORT_TIER_PRICES_CZK.tier8,
+          currency: " CZK",
           rewards: ["Všechny předchozí odměny", "Speciální poděkování v sekci 'Voice & Audio Supporters'"],
           limit: TIER_LIMITS["tier8"] ?? undefined,
           sold: 0
@@ -273,8 +254,8 @@ export const csContent: Content = {
         {
           id: "tier9",
           name: "Produkční patronát",
-          price: 18000,
-          currency: " Kč",
+          price: SUPPORT_TIER_PRICES_CZK.tier9,
+          currency: " CZK",
           rewards: ["Zvláštní poděkování jako významný produkční podporovatel", "Výrazné poděkování na webu a v titulcích hry"],
           limit: TIER_LIMITS["tier9"] ?? undefined,
           sold: 0
@@ -282,24 +263,10 @@ export const csContent: Content = {
       ]
     }
   },
-  thankYou: {
-    title: "Děkujeme",
-    subtitle: "Váš příspěvek byl přijat.",
-    orderLabel: "ID objednávky",
-    tierLabel: "Zvolená úroveň",
-    amountLabel: "Částka příspěvku",
-    supporterLabel: "Podporovatel",
-    emailLabel: "Kontaktní e-mail",
-    paymentIdLabel: "ID Stripe platby",
-    notesLabel: "Poznámky",
-    notesEmpty: "Žádné doplňující poznámky.",
-    emailNote: "Potvrzení a detaily příspěvku byly odeslány na váš e-mail.",
-    backBtn: "Přejít na web"
-  },
   terms: {
     title: "Všeobecné obchodní podmínky",
     lastUpdatedLabel: "Poslední aktualizace",
-    lastUpdatedValue: "27. června 2026",
+    lastUpdatedValue: "18. prosince 2026",
     intro: "Tyto Všeobecné obchodní podmínky upravují účast na crowdfundingové kampani Shadowless, kterou pořádá Petr Vurm (\"Tvůrce\"). Odesláním příspěvku potvrzujete, že s nimi souhlasíte.",
     sections: [
       {
@@ -322,13 +289,13 @@ export const csContent: Content = {
         id: "pledges",
         heading: "3. Příspěvky, platby a daně",
         paragraphs: [
-          "Veškeré platby zpracovává Stripe. Po potvrzení příspěvku je částka uvedená u vaší úrovně okamžitě stržena v uvedené měně.",
-          "Příspěvky jsou konečné a nevratné, ledaže vám kogentní spotřebitelská legislativa poskytuje zákonné právo na odstoupení. Tvůrce použije všechny obdržené prostředky výhradně na vývoj a administraci projektu Shadowless."
-        ],
+          "Nové příspěvky se hradí bankovním převodem v CZK. Zájemce nejprve požádá e-mailem o potvrzení dostupnosti odměny a platební instrukce. Příspěvek je zaevidován po připsání a spárování platby.",
+          "Tvůrce použije obdržené prostředky na vývoj a administraci projektu Shadowless. Zákonná práva spotřebitelů tím nejsou dotčena."
+],
         bullets: [
-          "Vaše banka nebo vydavatel karty může účtovat směnné poplatky, daně či další náklady, které nesete vy.",
-          "Platební údaje bezpečně uchovává Stripe; Tvůrce k nim nemá přístup ani je neukládá."
-        ]
+          "Banka může účtovat poplatky nebo převod měny. Před platbou si ověřte, že bude připsána potvrzená částka v CZK.",
+          "Web nevyžaduje údaje o platební kartě. Identifikátory a potvrzení převodů jsou vedeny v neveřejné evidenci."
+]
       },
       {
         id: "rewards",
@@ -336,7 +303,7 @@ export const csContent: Content = {
         paragraphs: [
           "Každá úroveň popisuje zamýšlené digitální odměny. Veškeré odměny jsou doručovány digitálně a elektronicky — žádná úroveň nezahrnuje fyzické zboží.",
           "Uvedené termíny jsou orientační. Produkční omezení mohou vyžadovat úpravy; Tvůrce bude o změnách informovat na e-mail připojený k vašemu příspěvku.",
-          "Pokud se konkrétní odměnu nepodaří zajistit, poskytne Tvůrce přiměřenou digitální náhradu stejné či vyšší hodnoty. Náhrada peněžní formou se neposkytuje."
+          "Pokud se konkrétní odměnu nepodaří zajistit, Tvůrce bude s podporovatelem řešit další postup; případná náhrada nemění zákonná práva spotřebitele."
         ]
       },
       {
@@ -365,8 +332,8 @@ export const csContent: Content = {
         ]
       }
     ],
-    pledgeReminderHeading: "Důležité upozornění k nevratnosti příspěvků",
-    pledgeReminderBody: "Všechny příspěvky do kampaně Shadowless se považují za nevratné dary, pokud vám závazná spotřebitelská legislativa neposkytuje jiné právo. Digitální odměny budou doručovány postupně podle stavu vývoje. Pokud by se rozsah nebo plán výrazně změnil, podporovatelé budou informováni přes web a e-mail.",
+    pledgeReminderHeading: "Důležité upozornění k příspěvkům",
+    pledgeReminderBody: "Shadowless je hra ve vývoji. Před platbou potvrďte dostupnost a podmínky konkrétní odměny e-mailem. Zákonná práva spotřebitelů zůstávají nedotčena. O významných změnách budou podporovatelé informováni.",
     contactHeading: "Kontakt",
     contactBusinessLabel: "Provozovatel",
     contactBusinessValue: "Petr Vurm, živnostník (Česká republika)",
@@ -379,7 +346,7 @@ export const csContent: Content = {
   privacy: {
     title: "Zásady zpracování osobních údajů",
     lastUpdatedLabel: "Poslední aktualizace",
-    lastUpdatedValue: "27. června 2026",
+    lastUpdatedValue: "18. prosince 2026",
     intro: "Tyto Zásady zpracování osobních údajů popisují, jak Petr Vurm (\"Tvůrce\") shromažďuje, zpracovává a chrání osobní údaje v rámci crowdfundingové kampaně Shadowless provozované na adrese shadowlessthegame.eu.",
     sections: [
       {
@@ -393,9 +360,9 @@ export const csContent: Content = {
         id: "data-collected",
         heading: "2. Jaké údaje shromažďujeme",
         paragraphs: [
-          "Při odesílání příspěvku shromažďujeme: jméno, příjmení, e-mailovou adresu, volitelné poznámky, referenci platby (Stripe payment intent ID), výši příspěvku, zvolenou úroveň a datum příspěvku.",
-          "Čísla platebních karet ani platební údaje neukládáme — zpracovává je výhradně Stripe (stripe.com). Podrobnosti o zpracování dat ze strany Stripe naleznete v jejich zásadách ochrany osobních údajů."
-        ]
+          "Při ručním potvrzení příspěvku zpracováváme kontaktní údaje zaslané e-mailem, zvolenou odměnu, částku, měnu, datum a údaje nezbytné k identifikaci bankovního převodu a doručení odměny.",
+          "Na webu není platební formulář; platba probíhá přes banku. Veřejný přehled obsahuje potvrzené částky a případně zveřejněné jméno či přezdívku se souhlasem podporovatele. E-maily a identifikátory bankovních plateb nezveřejňujeme."
+]
       },
       {
         id: "purpose",
@@ -407,7 +374,7 @@ export const csContent: Content = {
           "Správa příspěvku a doručení digitálních odměn — právní základ: plnění smlouvy.",
           "Zasílání potvrzení objednávky a novinek o kampani — právní základ: oprávněný zájem / souhlas.",
           "Plnění zákonných a účetních povinností — právní základ: zákonná povinnost.",
-          "Vedení veřejného seznamu podporovatelů (jméno, příjmení, částka) — právní základ: oprávněný zájem. Vymazání z tohoto seznamu lze kdykoliv vyžádat."
+          "Zveřejnění jména nebo přezdívky a příspěvku v seznamu podporovatelů — pouze na základě souhlasu, který lze odvolat."
         ]
       },
       {
@@ -433,16 +400,16 @@ export const csContent: Content = {
           "Vaše údaje sdílíme výhradně s níže uvedenými poskytovateli služeb za účelem provozu kampaně:",
         ],
         bullets: [
-          "Stripe, Inc. — zpracování plateb.",
-          "Resend / poskytovatel e-mailových služeb — zasílání potvrzení objednávek.",
-          "Supabase / hostitel databáze — uchovávání záznamů o příspěvcích."
-        ]
+          "Banky zapojené do převodu — zpracování platby.",
+          "Poskytovatel e-mailových služeb — komunikace a potvrzení příspěvků.",
+          "Hostitel webu — zveřejnění veřejného přehledu příspěvků. Dřívější platby a záznamy mohou nadále podléhat původním službám Stripe a Supabase."
+]
       },
       {
         id: "security",
         heading: "7. Bezpečnost",
         paragraphs: [
-          "Přijímáme přiměřená technická a organizační opatření na ochranu vašich osobních údajů. Veškeré platební údaje jsou zpracovávány výhradně prostřednictvím PCI-DSS-kompatibilní infrastruktury Stripe.",
+          "Soukromou evidenci a bankovní údaje nezveřejňujeme v repozitáři ani na webu. Přístup k ní je omezen na osoby oprávněné ke správě příspěvků.",
           "V případě narušení bezpečnosti dat, které představuje riziko pro vaše práva, budeme v souladu se zákonem informovat příslušný dozorový úřad a dotčené osoby."
         ]
       }

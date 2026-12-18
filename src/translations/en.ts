@@ -1,4 +1,5 @@
 import { TIER_LIMITS } from "@/constants/tiers";
+import { SUPPORT_TIER_PRICES_CZK } from "@/constants/support";
 import type { Content } from "@/types";
 
 export const enContent: Content = {
@@ -14,8 +15,7 @@ export const enContent: Content = {
     quote: "\"Some things cannot be escaped simply by closing a door.\"",
     pitch: "A family's fresh start slowly turns into a nightmare. Explore ever-changing environments, solve puzzles, and uncover the truth hidden beneath a seemingly ordinary life. In development — planned release: Q4 2030.",
     wishlist: "Add to Wishlist on Steam",
-    support: "Support Development",
-    supportStartovac: "Support via Startovač"
+    support: "Support Development"
   },
   lore: {
     label: "The Story",
@@ -70,9 +70,35 @@ export const enContent: Content = {
     ]
   },
   crowdfunding: {
+    bank: {
+      "chooseTier": "Support rewards",
+      "currencyNotice": "All amounts are in Czech koruna (CZK). For international transfers, check your bank’s exchange rate and fees.",
+      "tierLabel": "Choose a support tier",
+      "availabilityNotice": "Availability of limited rewards is confirmed by email.",
+      "beforeTransfer": "First send a non-binding email request. After availability, amount and payment reference are confirmed, you can make the transfer. Rewards are recorded only once payment is received.",
+      "request": "Request payment instructions",
+      "emailFallback": "If your email app does not open, contact",
+      "readTerms": "Before transferring, please read the",
+      "terms": "terms and conditions",
+      "privacy": "privacy policy",
+      "bankTitle": "Bank transfer",
+      "paymentNote": "Transfer to the following account only after email confirmation. This website does not process payments.",
+      "recipient": "Recipient",
+      "account": "Domestic Czech account",
+      "amount": "Selected tier amount",
+      "copy": "Copy",
+      "copied": "Copied.",
+      "copyFailed": "Select and copy the value manually.",
+      "referenceNote": "You will receive a payment reference by email. Do not include sensitive information in the transfer message.",
+      "emailBody": "Hello,\n\nI would like to support Shadowless at the {tier} tier for {amount}. Please confirm availability and send payment instructions.\n\nThank you.",
+      "progressTitle": "Confirmed contributions",
+      "contributions": "contributions",
+      "historyPending": "Historical contributions are being reconciled. The overall total will be published after verification.",
+      "recorded": "Newly recorded:",
+      "manualUpdates": "Contributions are updated manually after bank payments are checked. Names are published only with permission."
+},
     title: "Support the Project",
     intro: "Shadowless is an independent psychological horror in active development. The story is written, the vision is clear. Your support helps fund the next production phase and bring this game to life.",
-    primaryNote: "This website is the primary place to support Shadowless. Payments made here go directly to fund the game's development. Alternatively, you can support via Startovač — a well-known Czech crowdfunding platform. Both paths fund the same development of Shadowless.",
     funded: "Funded",
     statusLabel: {
       live: "ACTIVE",
@@ -97,7 +123,7 @@ export const enContent: Content = {
     },
     firstMilestone: {
       title: "First Milestone",
-      amount: 2500,
+      amount: 60000,
       description: "Casting / voice test, English voice-over test, audio direction, trailer preparation, first public presentation.",
       note: "The first milestone does not pay for the whole game — it funds the first production step."
     },
@@ -125,13 +151,13 @@ export const enContent: Content = {
     fairWarning: "Shadowless is a game in development. Your support helps fund its continued creation. Digital rewards will be delivered gradually based on development progress. Timelines may change depending on the scope, budget, and technical requirements of the game. If the scope or plan changes significantly, supporters will be informed via the website and email.",
     stretchGoalsTitle: "Milestones",
     stretchGoals: [
-      { amount: 2500, title: "First Voice of Shadows", description: "Casting, English voice-over test, audio direction and first public presentation." },
-      { amount: 10400, title: "Playable Demo", description: "First playable vertical slice demonstrating the core atmosphere and mechanics." },
-      { amount: 25000, title: "English Voice-Over for Demo", description: "Professional English voice acting for the playable demo — first characters brought to life." },
-      { amount: 50000, title: "Steam + Public Demo", description: "Steam page launch, public demo release, first wide-audience presentation of Shadowless." },
-      { amount: 100000, title: "Broader English Production", description: "Expanded English voice-over and audio production across more of the game." },
-      { amount: 200000, title: "Professional Czech Voice-Over", description: "Professional Czech dubbing — the game can be fully experienced in Czech as well." },
-      { amount: 400000, title: "Czech Dubbing with Known Voices", description: "Higher budget makes it possible to approach well-known Czech actors and voice artists. No specific names are guaranteed until contracts are signed." }
+      { amount: 60000, title: "First Voice of Shadows", description: "Casting, English voice-over test, audio direction and first public presentation." },
+      { amount: 250000, title: "Playable Demo", description: "First playable vertical slice demonstrating the core atmosphere and mechanics." },
+      { amount: 600000, title: "English Voice-Over for Demo", description: "Professional English voice acting for the playable demo — first characters brought to life." },
+      { amount: 1200000, title: "Steam + Public Demo", description: "Public demo release on Steam and a wider presentation of Shadowless." },
+      { amount: 2400000, title: "Broader English Production", description: "Expanded English voice-over and audio production across more of the game." },
+      { amount: 4800000, title: "Professional Czech Voice-Over", description: "Professional Czech dubbing — the game can be fully experienced in Czech as well." },
+      { amount: 9600000, title: "Czech Dubbing with Known Voices", description: "Higher budget makes it possible to approach well-known Czech actors and voice artists. No specific names are guaranteed until contracts are signed." }
     ],
     cta: "Support the Project",
     supporters: {
@@ -147,51 +173,6 @@ export const enContent: Content = {
       }
     },
     modal: {
-      title: "Choose Your Support",
-      recommendedLabel: "Recommended",
-      stepTitles: {
-        tier: "Select a Tier",
-        details: "Your Details",
-        card: "Payment Method",
-        review: "Review & Confirm"
-      },
-      stepDescriptions: {
-        tier: "Pick the tier that matches your level of support.",
-        details: "Tell us who you are so we can deliver your rewards.",
-        card: "Enter your card details using the secure Stripe form.",
-        review: "Review everything before completing your contribution."
-      },
-      payBtn: "Complete Support",
-      continueBtn: "Continue",
-      reviewBtn: "Go to Summary",
-      processing: "Processing...",
-      successTitle: "Support Received",
-      successMsg: "Thank you. Check your inbox for confirmation.",
-      closeBtn: "Close",
-      backToTiers: "Back to Tiers",
-      backToDetails: "Edit Details",
-      editDetails: "Change Details",
-      editPayment: "Change Payment Method",
-      selectedTier: "Selected Tier",
-      testCardNotice: "Use Stripe test card 4242 4242 4242 4242 with any future expiry, CVC 123, ZIP 12345.",
-      firstNameLabel: "First Name",
-      lastNameLabel: "Last Name",
-      emailLabel: "Email",
-      notesLabel: "Additional Notes",
-      notesOptionalHint: "Optional.",
-      summaryHeading: "Final Review",
-      summaryContact: "Contact",
-      summaryNotes: "Notes",
-      summaryAmount: "Total",
-      notesEmpty: "No additional notes provided.",
-      consentTerms: "I have read and agree to the Terms & Conditions.",
-      consentPrivacy: "I have read and agree to the Privacy Policy.",
-      consentGameDev: "I understand that Shadowless is a game in development and that digital rewards will be delivered gradually based on development progress.",
-      consentRequired: "Please confirm all consents to complete your contribution.",
-      validation: {
-        required: "This field is required.",
-        email: "Enter a valid email address."
-      },
       availability: {
         available: "{remaining} of {total} remaining",
         soldOut: "Sold Out"
@@ -200,8 +181,8 @@ export const enContent: Content = {
         {
           id: "tier1",
           name: "Symbolic Support",
-          price: 6,
-          currency: "$",
+          price: SUPPORT_TIER_PRICES_CZK.tier1,
+          currency: " CZK",
           rewards: ["Digital thank-you", "Name on the supporters wall on our website"],
           limit: TIER_LIMITS["tier1"] ?? undefined,
           sold: 0
@@ -209,8 +190,8 @@ export const enContent: Content = {
         {
           id: "tier2",
           name: "Name in Credits",
-          price: 12,
-          currency: "$",
+          price: SUPPORT_TIER_PRICES_CZK.tier2,
+          currency: " CZK",
           rewards: ["All previous rewards", "Your name in the game credits — Supporters section"],
           limit: TIER_LIMITS["tier2"] ?? undefined,
           sold: 0
@@ -218,8 +199,8 @@ export const enContent: Content = {
         {
           id: "tier3",
           name: "Digital Copy",
-          price: 19,
-          currency: "$",
+          price: SUPPORT_TIER_PRICES_CZK.tier3,
+          currency: " CZK",
           rewards: ["All previous rewards", "Digital copy of Shadowless after release. Preferred platform is Steam — exact delivery method will be confirmed based on distribution platform rules at the time of release."],
           limit: TIER_LIMITS["tier3"] ?? undefined,
           sold: 0
@@ -227,8 +208,8 @@ export const enContent: Content = {
         {
           id: "tier4",
           name: "Founder Pack",
-          price: 31,
-          currency: "$",
+          price: SUPPORT_TIER_PRICES_CZK.tier4,
+          currency: " CZK",
           rewards: ["Digital copy of Shadowless", "Digital soundtrack", "Wallpaper pack", "Name on the supporters wall"],
           limit: TIER_LIMITS["tier4"] ?? undefined,
           sold: 0
@@ -236,8 +217,8 @@ export const enContent: Content = {
         {
           id: "tier5",
           name: "Truth Seeker",
-          price: 56,
-          currency: "$",
+          price: SUPPORT_TIER_PRICES_CZK.tier5,
+          currency: " CZK",
           rewards: ["All previous rewards", "Digital artbook", "Lore PDF document", "Name in game credits"],
           recommended: true,
           limit: TIER_LIMITS["tier5"] ?? undefined,
@@ -246,8 +227,8 @@ export const enContent: Content = {
         {
           id: "tier6",
           name: "Archivist",
-          price: 94,
-          currency: "$",
+          price: SUPPORT_TIER_PRICES_CZK.tier6,
+          currency: " CZK",
           rewards: ["All previous rewards", "Access to development updates and behind-the-scenes materials", "Closed community access (when launched)"],
           limit: TIER_LIMITS["tier6"] ?? undefined,
           sold: 0
@@ -255,8 +236,8 @@ export const enContent: Content = {
         {
           id: "tier7",
           name: "Dev Patron",
-          price: 188,
-          currency: "$",
+          price: SUPPORT_TIER_PRICES_CZK.tier7,
+          currency: " CZK",
           rewards: ["All previous rewards", "Access to a test build when available — timeline depends on development progress", "Featured thanks in credits and on the website"],
           limit: TIER_LIMITS["tier7"] ?? undefined,
           sold: 0
@@ -264,8 +245,8 @@ export const enContent: Content = {
         {
           id: "tier8",
           name: "Voice Patron",
-          price: 375,
-          currency: "$",
+          price: SUPPORT_TIER_PRICES_CZK.tier8,
+          currency: " CZK",
           rewards: ["All previous rewards", "Special thanks in the 'Voice & Audio Supporters' section"],
           limit: TIER_LIMITS["tier8"] ?? undefined,
           sold: 0
@@ -273,8 +254,8 @@ export const enContent: Content = {
         {
           id: "tier9",
           name: "Production Patron",
-          price: 750,
-          currency: "$",
+          price: SUPPORT_TIER_PRICES_CZK.tier9,
+          currency: " CZK",
           rewards: ["Special thanks as a significant production supporter", "Prominent thanks on the website and in game credits"],
           limit: TIER_LIMITS["tier9"] ?? undefined,
           sold: 0
@@ -282,24 +263,10 @@ export const enContent: Content = {
       ]
     }
   },
-  thankYou: {
-    title: "Thank You",
-    subtitle: "Your contribution has been received.",
-    orderLabel: "Order ID",
-    tierLabel: "Selected Tier",
-    amountLabel: "Contribution Amount",
-    supporterLabel: "Supporter",
-    emailLabel: "Contact Email",
-    paymentIdLabel: "Stripe Payment ID",
-    notesLabel: "Notes",
-    notesEmpty: "No additional notes provided.",
-    emailNote: "Confirmation and contribution details have been sent to your email.",
-    backBtn: "Visit Website"
-  },
   terms: {
     title: "Terms & Conditions",
     lastUpdatedLabel: "Last updated",
-    lastUpdatedValue: "27 June 2026",
+    lastUpdatedValue: "18 December 2026",
     intro: "These Terms & Conditions govern your participation in the Shadowless crowdfunding campaign operated by Petr Vurm (the \"Creator\"). By making a pledge you acknowledge and accept the provisions below.",
     sections: [
       {
@@ -322,13 +289,13 @@ export const enContent: Content = {
         id: "pledges",
         heading: "3. Pledges, Payments and Taxes",
         paragraphs: [
-          "Stripe processes all payments. When you confirm your pledge, the amount displayed for your tier is charged immediately in the listed currency.",
-          "Pledges are final and non-refundable except where mandatory consumer legislation grants you a statutory right of withdrawal. The Creator applies all received funds exclusively to the development and administration of Shadowless."
-        ],
+          "New contributions are paid by bank transfer in CZK. First request reward availability and payment instructions by email. A contribution is recorded once the payment has been received and matched.",
+          "The Creator uses received funds for development and administration of Shadowless. Statutory consumer rights remain unaffected."
+],
         bullets: [
-          "Your bank or card issuer may add conversion fees, taxes, or other charges, which remain your responsibility.",
-          "Stripe securely stores and protects payment credentials; the Creator never receives or retains your card information."
-        ]
+          "Your bank may charge fees or convert currencies. Check that the confirmed amount in CZK will be credited before paying.",
+          "The website does not request card data. Transfer identifiers and confirmations are kept in private records."
+]
       },
       {
         id: "rewards",
@@ -336,7 +303,7 @@ export const enContent: Content = {
         paragraphs: [
           "Each pledge tier describes intended digital rewards. All rewards are delivered digitally and electronically — there are no physical goods associated with any tier.",
           "Delivery timelines are estimates. Production constraints may require adjustments, and the Creator will communicate updates via the email associated with your pledge.",
-          "If a specific reward becomes impracticable, the Creator will provide a reasonable digital substitute of equal or greater value. Refunds are not available in lieu of such substitutions."
+          "If a specific reward becomes impracticable, the Creator will discuss the next steps with the supporter; any substitute does not affect statutory consumer rights."
         ]
       },
       {
@@ -365,8 +332,8 @@ export const enContent: Content = {
         ]
       }
     ],
-    pledgeReminderHeading: "Important notice on non-refundable pledges",
-    pledgeReminderBody: "All contributions to the Shadowless campaign are treated as non-refundable donations unless mandatory consumer law provides otherwise. Digital rewards will be delivered gradually based on development progress. If the scope or plan changes significantly, supporters will be informed via the website and email.",
+    pledgeReminderHeading: "Important information about contributions",
+    pledgeReminderBody: "Shadowless is in development. Confirm the availability and terms of your chosen reward by email before paying. Statutory consumer rights remain unaffected. Supporters will be informed of significant changes.",
     contactHeading: "Contact",
     contactBusinessLabel: "Registered owner",
     contactBusinessValue: "Petr Vurm, sole proprietor (Czech Republic)",
@@ -379,7 +346,7 @@ export const enContent: Content = {
   privacy: {
     title: "Privacy Policy",
     lastUpdatedLabel: "Last updated",
-    lastUpdatedValue: "27 June 2026",
+    lastUpdatedValue: "18 December 2026",
     intro: "This Privacy Policy explains how Petr Vurm (\"the Creator\") collects, uses, and protects personal data in connection with the Shadowless crowdfunding campaign operated via shadowlessthegame.eu.",
     sections: [
       {
@@ -393,9 +360,9 @@ export const enContent: Content = {
         id: "data-collected",
         heading: "2. Data We Collect",
         paragraphs: [
-          "When you make a contribution, we collect: first name, last name, email address, optional notes, payment reference (Stripe payment intent ID), amount contributed, selected tier, and date of contribution.",
-          "We do not store full card numbers or payment credentials — these are handled exclusively by Stripe (stripe.com). Please refer to Stripe's privacy policy for details on their data handling."
-        ]
+          "When manually confirming a contribution, we process contact details sent by email, the selected reward, amount, currency, date and information necessary to identify the bank transfer and deliver the reward.",
+          "There is no payment form on the website; payments are made through your bank. The public summary contains confirmed amounts and, with permission, a supporter’s chosen name or alias. Email addresses and bank payment identifiers are not published."
+]
       },
       {
         id: "purpose",
@@ -407,7 +374,7 @@ export const enContent: Content = {
           "Administering your pledge and delivering digital rewards — legal basis: performance of a contract.",
           "Sending order confirmations and campaign updates — legal basis: legitimate interest / consent.",
           "Complying with legal and accounting obligations — legal basis: legal obligation.",
-          "Maintaining the public supporters list (first name, last name, amount) — legal basis: legitimate interest. You may request removal at any time."
+          "Publishing a name or alias and contribution in the public supporters list — only with consent, which can be withdrawn."
         ]
       },
       {
@@ -433,16 +400,16 @@ export const enContent: Content = {
           "We share your data with the following service providers solely to operate the campaign:",
         ],
         bullets: [
-          "Stripe, Inc. — payment processing.",
-          "Resend / email service provider — sending order confirmations.",
-          "Supabase / database host — storing contribution records."
-        ]
+          "Banks involved in the transfer — payment processing.",
+          "Email service provider — communications and contribution confirmations.",
+          "Website hosting provider — publishing the public contribution summary. Earlier payments and records may remain subject to the former Stripe and Supabase services."
+]
       },
       {
         id: "security",
         heading: "7. Security",
         paragraphs: [
-          "We take reasonable technical and organisational measures to protect your personal data. All payment data is processed exclusively through Stripe's PCI-DSS-compliant infrastructure.",
+          "Private records and bank payment information are not published in the repository or on the website. Access is restricted to authorised persons managing contributions.",
           "In the event of a data breach that poses a risk to your rights, we will notify the relevant supervisory authority and affected individuals as required by law."
         ]
       }
