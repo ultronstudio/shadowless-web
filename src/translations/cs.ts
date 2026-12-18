@@ -102,7 +102,8 @@ export const csContent: Content = {
       "and": "a",
       "stockNote": "Počet volných odměn vychází z evidovaných plateb a rezervací. Web neprovádí rezervaci v reálném čase.",
       "startNote": "Vygenerujte si platební údaje s vlastním ID objednávky. QR kód platbu pouze předvyplní ve vaší bance.",
-      "startPayment": "Vygenerovat QR platbu"
+      "startPayment": "Vygenerovat QR platbu",
+      "newPayment": "Nová platba"
     },
     title: "Podpořte projekt",
     intro: "Příspěvkem pomůžete financovat vývoj hry Shadowless. Vyberte si úroveň podpory a příslušné digitální odměny.",

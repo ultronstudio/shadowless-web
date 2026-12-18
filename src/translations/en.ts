@@ -102,7 +102,8 @@ export const enContent: Content = {
       "and": "and",
       "stockNote": "Availability reflects recorded payments and reservations. The website does not reserve rewards in real time.",
       "startNote": "Generate payment details with your own order ID. The QR code only prepares the transfer in your bank app.",
-      "startPayment": "Generate QR payment"
+      "startPayment": "Generate QR payment",
+      "newPayment": "New payment"
     },
     title: "Support the Project",
     intro: "Contributions help fund Shadowless. Choose a support tier and its digital rewards.",

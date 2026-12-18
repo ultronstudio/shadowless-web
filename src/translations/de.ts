@@ -102,7 +102,8 @@ export const deContent: Content = {
       "and": "und",
       "stockNote": "Die Verfügbarkeit basiert auf erfassten Zahlungen und Reservierungen. Die Website reserviert keine Belohnungen in Echtzeit.",
       "startNote": "Erstelle Zahlungsdaten mit einer eigenen Bestell-ID. Der QR-Code bereitet die Überweisung nur in deiner Banking-App vor.",
-      "startPayment": "QR-Zahlung erstellen"
+      "startPayment": "QR-Zahlung erstellen",
+      "newPayment": "Neue Zahlung"
     },
     title: "Das Projekt unterstützen",
     intro: "Mit deinem Beitrag unterstützt du die Entwicklung von Shadowless. Wähle eine Unterstützungsstufe und ihre digitalen Belohnungen.",
