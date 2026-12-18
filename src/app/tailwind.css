@@ -50,3 +50,20 @@
 		opacity: 1;
 	}
 }
+
+/* Tailwind Preflight resets the native button cursor. Keep interactive controls discoverable. */
+a[href],
+button:not(:disabled),
+input[type="button"]:not(:disabled),
+input[type="submit"]:not(:disabled),
+input[type="reset"]:not(:disabled),
+[role="button"]:not([aria-disabled="true"]),
+summary {
+	cursor: pointer;
+}
+
+button:disabled,
+input:disabled,
+[role="button"][aria-disabled="true"] {
+	cursor: not-allowed;
+}
