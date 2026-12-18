@@ -1,19 +1,4 @@
 /**
- * Crowdfunding statistics interface
- *
- * @property {number} currentAmmount The current amount of funds raised.
- * @property {number} targetAmmount The target amount of funds to be raised.
- * @property {number} backers The number of backers who have contributed.
- * @property {number} daysLeft The number of days left in the crowdfunding campaign.
- */
-export interface CrowdfundingStats {
-    currentAmount: number;
-    targetAmount: number;
-    backers: number;
-    daysLeft: number;
-}
-
-/**
  * Game feature interface
  *
  * @property {string} title The title of the game feature.
@@ -45,28 +30,6 @@ export interface DonationTier {
   recommended?: boolean;
   limit?: number;
   sold?: number;
-}
-
-export interface DonorDetails {
-  firstName: string;
-  lastName: string;
-  email: string;
-  notes?: string;
-}
-
-export interface DonorContribution {
-  firstName: string;
-  lastName: string;
-  totalAmountUsd: number;
-}
-
-export interface OrderDetails {
-  tier: DonationTier;
-  orderId: string;
-  date: string;
-  donor: DonorDetails;
-  stripePaymentIntentId?: string;
-  currencyCode?: string;
 }
 
 export interface StretchGoal {
@@ -125,7 +88,6 @@ export interface Content {
     pitch: string;
     wishlist: string;
     support: string;
-    supportStartovac: string;
   };
   lore: {
     label: string;
@@ -150,9 +112,35 @@ export interface Content {
     items: { title: string; desc: string }[];
   };
   crowdfunding: {
+    bank: {
+      chooseTier: string;
+      currencyNotice: string;
+      tierLabel: string;
+      availabilityNotice: string;
+      beforeTransfer: string;
+      request: string;
+      emailFallback: string;
+      readTerms: string;
+      terms: string;
+      privacy: string;
+      bankTitle: string;
+      paymentNote: string;
+      recipient: string;
+      account: string;
+      amount: string;
+      copy: string;
+      copied: string;
+      copyFailed: string;
+      referenceNote: string;
+      emailBody: string;
+      progressTitle: string;
+      contributions: string;
+      historyPending: string;
+      recorded: string;
+      manualUpdates: string;
+    };
     title: string;
     intro: string;
-    primaryNote: string;
     funded: string;
     statusLabel: {
       live: string;
@@ -202,71 +190,12 @@ export interface Content {
       };
     };
     modal: {
-      title: string;
-      recommendedLabel: string;
-      stepTitles: {
-        tier: string;
-        details: string;
-        card: string;
-        review: string;
-      };
-      stepDescriptions: {
-        tier: string;
-        details: string;
-        card: string;
-        review: string;
-      };
-      payBtn: string;
-      continueBtn: string;
-      reviewBtn: string;
-      processing: string;
-      successTitle: string;
-      successMsg: string;
-      closeBtn: string;
-      backToTiers: string;
-      backToDetails: string;
-      editDetails: string;
-      editPayment: string;
-      selectedTier: string;
-      testCardNotice: string;
-      firstNameLabel: string;
-      lastNameLabel: string;
-      emailLabel: string;
-      notesLabel: string;
-      notesOptionalHint: string;
-      summaryHeading: string;
-      summaryContact: string;
-      summaryNotes: string;
-      summaryAmount: string;
-      notesEmpty: string;
-      consentTerms: string;
-      consentPrivacy: string;
-      consentGameDev: string;
-      consentRequired: string;
-      validation: {
-        required: string;
-        email: string;
-      };
       availability: {
         available: string;
         soldOut: string;
       };
       tiers: DonationTier[];
     };
-  };
-  thankYou: {
-    title: string;
-    subtitle: string;
-    orderLabel: string;
-    tierLabel: string;
-    amountLabel: string;
-    supporterLabel: string;
-    emailLabel: string;
-    paymentIdLabel: string;
-    notesLabel: string;
-    notesEmpty: string;
-    emailNote: string;
-    backBtn: string;
   };
   terms: TermsContent;
   privacy: PrivacyContent;
@@ -279,20 +208,3 @@ export interface Content {
   };
 }
 
-export const RATES: Record<Language, number> = {
-  en: 1,
-  cs: 24, // 330,000 USD * 24 = ~7,920,000 CZK
-  de: 0.91 // 330,000 USD * 0.91 = ~300,300 EUR
-};
-
-export const CURRENCY_SYMBOLS: Record<Language, string> = {
-  en: '$',
-  cs: ' Kč',
-  de: ' €'
-};
-
-export const CURRENCY_CODES: Record<Language, string> = {
-  en: 'USD',
-  cs: 'CZK',
-  de: 'EUR'
-};

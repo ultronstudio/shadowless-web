@@ -28,8 +28,8 @@ function resolvePageKey(pathname: string): PageKey {
         return "terms";
     }
 
-    if (pathname.startsWith("/thank-you")) {
-        return "thankYou";
+    if (pathname.startsWith("/privacy")) {
+        return "privacy";
     }
 
     return FALLBACK_PAGE;
@@ -202,20 +202,6 @@ function Navigation({ content, lang, isSwitching, onLangChange }: NavigationProp
                             ></span>
                         </Link>
                         <Link
-                            href={isHome ? "#crowdfunding" : "/#crowdfunding"}
-                            onClick={(e) => scrollToSection(e, "crowdfunding")}
-                            className={navLinkClass("crowdfunding")}
-                        >
-                            {content.nav.campaign}
-                            <span
-                                className={`absolute -bottom-1 left-0 w-full h-px bg-blood transform origin-left transition-transform duration-300 ${
-                                    activeSection === "crowdfunding"
-                                        ? "scale-x-100"
-                                        : "scale-x-0 group-hover:scale-x-100"
-                                }`}
-                            ></span>
-                        </Link>
-                        <Link
                             href={isHome ? "#gallery" : "/#gallery"}
                             onClick={(e) => scrollToSection(e, "gallery")}
                             className={navLinkClass("gallery")}
@@ -224,6 +210,20 @@ function Navigation({ content, lang, isSwitching, onLangChange }: NavigationProp
                             <span
                                 className={`absolute -bottom-1 left-0 w-full h-px bg-blood transform origin-left transition-transform duration-300 ${
                                     activeSection === "gallery"
+                                        ? "scale-x-100"
+                                        : "scale-x-0 group-hover:scale-x-100"
+                                }`}
+                            ></span>
+                        </Link>
+                        <Link
+                            href={isHome ? "#crowdfunding" : "/#crowdfunding"}
+                            onClick={(e) => scrollToSection(e, "crowdfunding")}
+                            className={navLinkClass("crowdfunding")}
+                        >
+                            {content.nav.campaign}
+                            <span
+                                className={`absolute -bottom-1 left-0 w-full h-px bg-blood transform origin-left transition-transform duration-300 ${
+                                    activeSection === "crowdfunding"
                                         ? "scale-x-100"
                                         : "scale-x-0 group-hover:scale-x-100"
                                 }`}

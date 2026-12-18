@@ -1,78 +1,104 @@
 import { TIER_LIMITS } from "@/constants/tiers";
+import { SUPPORT_TIER_PRICES_CZK } from "@/constants/support";
 import type { Content } from "@/types";
 
 export const deContent: Content = {
   nav: {
     story: "Geschichte",
     game: "Spiel",
-    campaign: "Kampagne",
+    campaign: "Unterstützen",
     gallery: "Galerie",
     steam: "Steam"
   },
   hero: {
-    subtitle: "Tschechischer psychologischer Horror",
-    quote: "\"Ein tschechischer psychologischer Horror über Schuld, Stille und ein Haus, das niemals vergisst.\"",
-    pitch: "Hilf dabei, die erste Produktionsphase zu finanzieren: englische Vertonung, Sound, ein spielbares Demo und die Steam-Vorbereitung. Shadowless ist ein unabhängiges Solo-Projekt — jede Unterstützung bringt das Spiel dem Abschluss näher.",
-    wishlist: "Auf die Wunschliste",
-    support: "Direkt unterstützen",
-    supportStartovac: "Über Startovač unterstützen"
+    subtitle: "Storyorientierter Psychohorror aus der Ego-Perspektive",
+    quote: "\"Manchen Dingen kann man nicht entkommen, indem man einfach eine Tür schließt.\"",
+    pitch: "Der Neuanfang einer Familie wird langsam zum Albtraum. Erkunden Sie wandelbare Umgebungen, lösen Sie Rätsel und enthüllen Sie die Wahrheit hinter einem scheinbar gewöhnlichen Leben. In Entwicklung – geplante Veröffentlichung: 4. Quartal 2030.",
+    wishlist: "Auf die Steam-Wunschliste",
+    support: "Entwicklung unterstützen"
   },
   lore: {
-    label: "Die Erzählung",
-    title: "Dalton Adams",
-    p1: "Shadowless ist keine Geschichte über ein Spukhaus. Es ist die Obduktion einer Seele.",
-    p2: "Du bist Dalton Adams. Ein Mann auf der Flucht vor dem Echo eines Lebens, das nicht mehr existiert. Der Umzug in ein abgelegenes tschechisches Dorf sollte ein Neuanfang sein, doch die Stille hier wiegt schwer. Nach Lucys Unfall und Ethans ... Veränderung ... ist Isolation nicht mehr nur körperlich.",
-    p3: "Das Haus hört zu. Es atmet. Und es erinnert sich an Dinge, die du vergessen wolltest.",
-    quote: "\"Kommen die Wände näher, oder dehnt sich dein Verstand in die Leere aus? In diesem Haus ist geistige Gesundheit eine begrenzte Ressource.\"",
-    p4: "Stell dich dem, was in den Augenwinkeln lauert. Aber denk daran: Die Wahrheit zu erkennen, könnte schlimmer sein als der Wahnsinn selbst."
+    label: "Geschichte",
+    title: "Die Familie Adams",
+    p1: "Dalton Adams zieht mit seiner Frau Lucy und seinem Sohn Ethan in ein neues Zuhause.",
+    p2: "Dalton Adams zieht gemeinsam mit seiner Frau Lucy und seinem Sohn Ethan in ein neues Zuhause. Es ist eine Gelegenheit, neu anzufangen und gemeinsame Erinnerungen zu schaffen.",
+    p3: "Zunächst scheint alles normal zu sein. Doch nach und nach treten kleine Unstimmigkeiten auf. Gegenstände befinden sich nicht mehr an ihrem gewohnten Platz und vertraute Räume verändern sich.",
+    quote: "\"Können Sie dem, was Sie sehen, wirklich vertrauen?\"",
+    p4: "Je tiefer Sie in die Geschichte der Familie Adams eintauchen, desto schwieriger wird es, zwischen Wirklichkeit und Ihrer eigenen Wahrnehmung zu unterscheiden."
   },
   about: {
-    title: "Labyrinth des",
-    titleHighlight: "Unterbewusstseins",
-    envDescription: "Das Haus der Adams ist ein feindlicher Organismus. Angetrieben von Unreal Engine 5 ist jeder Schatten berechnet, jedes Knarren eine Warnung. Der Grundriss verschiebt sich, sobald du nicht hinsiehst. Vom erstickenden Dachboden bis zum bodenlosen Keller spiegelt die Umgebung Daltons zerfallende Psyche wider.",
-    gameplayTitle: "Überleben",
+    title: "Eine vertraute Welt.",
+    titleHighlight: "Unbekannte Regeln.",
+    envDescription: "Erkunden Sie detailreich gestaltete Umgebungen, die sich im Laufe der Geschichte verändern. Orte, die einst sicher wirkten, werden allmählich zu einer Quelle des Unbehagens. Scheinbar alltägliche Details können wichtige Zusammenhänge verbergen.",
+    gameplayTitle: "Gameplay",
     gameplayPoints: [
-      "Totale Hilflosigkeit. Keine Waffen. Kein Kampf. Deine einzige Verteidigung ist Laufen, Verstecken oder Beten.",
-      "Fragmente der Wahrheit. Setze die Tragödie über Environmental Storytelling zusammen. Das Haus kennt die Antworten.",
-      "Nicht-euklidische Rätsel. Logik gilt hier nicht. Manipuliere eine Realität, die permanent zerbricht."
+      "Erkundung und Interaktion mit der Umgebung. Beobachten, untersuchen und lösen Sie Rätsel.",
+      "Kein Kampfsystem. Stellen Sie sich unbekannten Bedrohungen ohne Waffen zur Verteidigung.",
+      "Entscheidungen mit erzählerischen Konsequenzen. Entdecken Sie optionale Ereignisse und verschiedene Enden."
     ],
     features: [
       {
-        title: "Psychologischer Terror",
-        description: "Keine billigen Jump-Scares. Nur eine erstickende Atmosphäre, die lange nach dem Spiel bleibt.",
+        title: "Psychologischer Horror",
+        description: "Langsam zunehmende Spannung, Unsicherheit und eine emotionale Verbindung zu den Charakteren.",
         icon: "brain"
       },
       {
         title: "Unzuverlässige Realität",
-        description: "Hat sich die Puppe bewegt? War die Tür vorher da? Traue nichts – nicht einmal deinen Augen.",
+        description: "Veränderungen vertrauter Räume erschüttern das Vertrauen in die eigene Wahrnehmung.",
         icon: "eye"
       },
       {
-        title: "Next-Gen Grauen",
-        description: "Lumen- und Nanite-Technologie liefert Fotorealismus, der den Horror unangenehm greifbar macht.",
+        title: "Geschichte und Entscheidungen",
+        description: "Ihre Handlungen können den Verlauf und das Ende der Geschichte beeinflussen.",
         icon: "monitor"
       },
       {
-        title: "Reaktives Audio",
-        description: "Metasounds erschaffen eine Klanglandschaft, in der Stille lauter ist als ein Schrei.",
+        title: "Sound und Atmosphäre",
+        description: "Sounddesign, Licht und gezielte Stille erzeugen ein Gefühl des Unbehagens.",
         icon: "home"
       }
     ]
   },
   gallery: {
-    title: "Galerie der Angst",
-    subtitle: "Visuelle Beweise des Verfalls",
+    title: "Galerie",
+    subtitle: "Bildmaterial aus der Entwicklung. Die visuelle Gestaltung des Spiels kann sich ändern.",
     items: [
-      { title: "Schlafzimmer", desc: "Ein Ort, der einst willkommen hieß. Jetzt warnt." },
-      { title: "Flur", desc: "Manche Treppen führen nur nach unten." },
-      { title: "Wohnzimmer", desc: "Erinnerungen, konserviert in Staub und Reue." },
-      { title: "Badezimmer", desc: "Was auch immer hier passiert ist, es war kein Gebet." }
+      { title: "Schlafzimmer", desc: "Ein Einblick in die Umgebung des Hauses." },
+      { title: "Flur", desc: "Ein Einblick in die Atmosphäre des Innenraums." },
+      { title: "Wohnzimmer", desc: "Ein Einblick in die Wohnräume." },
+      { title: "Badezimmer", desc: "Ein Einblick in die Umgebungsgestaltung." }
     ]
   },
   crowdfunding: {
+    bank: {
+      "chooseTier": "Belohnungen für deine Unterstützung",
+      "currencyNotice": "Alle Beträge sind in tschechischen Kronen (CZK) angegeben. Prüfe bei Auslandsüberweisungen den Wechselkurs und die Gebühren deiner Bank.",
+      "tierLabel": "Unterstützungsstufe auswählen",
+      "availabilityNotice": "Die Verfügbarkeit limitierter Belohnungen wird per E-Mail bestätigt.",
+      "beforeTransfer": "Sende zunächst eine unverbindliche Anfrage per E-Mail. Nach Bestätigung der Verfügbarkeit, des Betrags und der Zahlungsreferenz kannst du überweisen. Die Belohnung wird erst nach Zahlungseingang erfasst.",
+      "request": "Zahlungsinformationen anfragen",
+      "emailFallback": "Falls sich dein E-Mail-Programm nicht öffnet, schreibe an",
+      "readTerms": "Bitte lies vor der Überweisung die",
+      "terms": "AGB",
+      "privacy": "Datenschutzerklärung",
+      "bankTitle": "Banküberweisung",
+      "paymentNote": "Überweise erst nach Bestätigung per E-Mail auf das folgende Konto. Die Website verarbeitet selbst keine Zahlungen.",
+      "recipient": "Empfänger",
+      "account": "Tschechische Kontonummer",
+      "amount": "Betrag der gewählten Stufe",
+      "copy": "Kopieren",
+      "copied": "Kopiert.",
+      "copyFailed": "Markiere und kopiere den Wert manuell.",
+      "referenceNote": "Die Zahlungsreferenz erhältst du per E-Mail. Gib im Verwendungszweck keine sensiblen Daten an.",
+      "emailBody": "Hallo,\n\nich möchte Shadowless mit der Stufe {tier} für {amount} unterstützen. Bitte bestätige die Verfügbarkeit und sende mir die Zahlungsinformationen.\n\nVielen Dank.",
+      "progressTitle": "Bestätigte Beiträge",
+      "contributions": "Beiträge",
+      "historyPending": "Frühere Beiträge werden derzeit abgeglichen. Der Gesamtbetrag wird nach der Prüfung veröffentlicht.",
+      "recorded": "Neu erfasst:",
+      "manualUpdates": "Beiträge werden nach Prüfung der Bankzahlungen manuell aktualisiert. Namen werden nur mit Einwilligung veröffentlicht."
+},
     title: "Das Projekt unterstützen",
     intro: "Shadowless ist ein unabhängiger psychologischer Horror in aktiver Entwicklung. Die Geschichte ist geschrieben, die Vision ist klar. Deine Unterstützung finanziert die nächste Produktionsphase und bringt dieses Spiel zum Leben.",
-    primaryNote: "Diese Website ist der primäre Ort zur Unterstützung von Shadowless. Zahlungen über diese Website fließen direkt in die Spielentwicklung. Alternativ kannst du über Startovač unterstützen — eine bekannte tschechische Crowdfunding-Plattform. Beide Wege finanzieren dieselbe Entwicklung von Shadowless.",
     funded: "Finanziert",
     statusLabel: {
       live: "AKTIV",
@@ -84,8 +110,8 @@ export const deContent: Content = {
     developerTitle: "Der Entwickler",
     developerName: "Petr Vurm",
     developerRole: "Einzelentwickler",
-    developerBio: "Ich bin Petr. Schüler, Entwickler, Horror-Fanatiker. Ich will nicht nur ein Spiel machen – ich will eine Narbe auf deiner Psyche hinterlassen. Shadowless ist meine Vision davon, was geschieht, wenn im Kopf das Licht erlischt.",
-    developerQuote: "\"Hilf mir, einen Albtraum zu bauen, den wir alle teilen können.\"",
+    developerBio: "Ich bin Petr Vurm, der unabhängige Entwickler von Shadowless. Ich entwickle das Spiel allein in Unreal Engine 5 mit meinem eigenen modularen PVX-Framework. Mein Ziel ist ein psychologisches Horrorspiel, das von Geschichte, Atmosphäre und der Verbindung zu den Charakteren lebt.",
+    developerQuote: "\"Ich möchte ein Horrorspiel schaffen, dessen Geschichte nach dem Abspann noch lange im Gedächtnis bleibt.\"",
     breakdownTitle: "Wie die Mittel verwendet werden",
     breakdown: {
       dev: "Grundlegende Entwicklung",
@@ -97,7 +123,7 @@ export const deContent: Content = {
     },
     firstMilestone: {
       title: "Erster Meilenstein",
-      amount: 2275,
+      amount: 60000,
       description: "Casting / Sprach-Test, englischer Voice-Over-Test, Audioleitung, Trailer-Vorbereitung und erste öffentliche Präsentation.",
       note: "Der erste Meilenstein finanziert nicht das gesamte Spiel — er finanziert den ersten Produktionsschritt."
     },
@@ -125,13 +151,13 @@ export const deContent: Content = {
     fairWarning: "Shadowless ist ein Spiel in Entwicklung. Deine Unterstützung hilft, seine weitere Entwicklung zu finanzieren. Digitale Belohnungen werden schrittweise je nach Entwicklungsfortschritt geliefert. Zeitpläne können sich je nach Umfang, Budget und technischen Anforderungen des Spiels ändern. Wenn sich Umfang oder Plan wesentlich ändert, werden Unterstützer über die Website und per E-Mail informiert.",
     stretchGoalsTitle: "Meilensteine",
     stretchGoals: [
-      { amount: 2275, title: "Erste Stimme der Schatten", description: "Casting, englischer Voice-Over-Test, Audioleitung und erste öffentliche Präsentation." },
-      { amount: 9450, title: "Spielbares Demo", description: "Erster spielbarer Vertical Slice, der die Kernatmosphäre und Mechaniken zeigt." },
-      { amount: 22750, title: "Englische Vertonung für Demo", description: "Professionelle englische Sprecher für das spielbare Demo — erste Charaktere werden lebendig." },
-      { amount: 45500, title: "Steam + Öffentliches Demo", description: "Steam-Seiten-Launch, Veröffentlichung des öffentlichen Demos, erste breite Präsentation von Shadowless." },
-      { amount: 91000, title: "Erweiterte englische Produktion", description: "Erweiterung der englischen Vertonung und Audioproduktion auf mehr Teile des Spiels." },
-      { amount: 182000, title: "Professionelle tschechische Vertonung", description: "Professionelle tschechische Synchronisation — das Spiel ist vollständig auf Tschechisch spielbar." },
-      { amount: 364000, title: "Tschechische Synchronisation mit bekannten Stimmen", description: "Höheres Budget ermöglicht es, bekannte tschechische Schauspieler und Sprecher anzusprechen. Keine spezifischen Namen werden garantiert, bis Verträge unterzeichnet sind." }
+      { amount: 60000, title: "Erste Stimme der Schatten", description: "Casting, englischer Voice-Over-Test, Audioleitung und erste öffentliche Präsentation." },
+      { amount: 250000, title: "Spielbares Demo", description: "Erster spielbarer Vertical Slice, der die Kernatmosphäre und Mechaniken zeigt." },
+      { amount: 600000, title: "Englische Vertonung für Demo", description: "Professionelle englische Sprecher für das spielbare Demo — erste Charaktere werden lebendig." },
+      { amount: 1200000, title: "Steam + Öffentliches Demo", description: "Veröffentlichung des öffentlichen Demos auf Steam und eine breitere Präsentation von Shadowless." },
+      { amount: 2400000, title: "Erweiterte englische Produktion", description: "Erweiterung der englischen Vertonung und Audioproduktion auf mehr Teile des Spiels." },
+      { amount: 4800000, title: "Professionelle tschechische Vertonung", description: "Professionelle tschechische Synchronisation — das Spiel ist vollständig auf Tschechisch spielbar." },
+      { amount: 9600000, title: "Tschechische Synchronisation mit bekannten Stimmen", description: "Höheres Budget ermöglicht es, bekannte tschechische Schauspieler und Sprecher anzusprechen. Keine spezifischen Namen werden garantiert, bis Verträge unterzeichnet sind." }
     ],
     cta: "Projekt unterstützen",
     supporters: {
@@ -147,51 +173,6 @@ export const deContent: Content = {
       }
     },
     modal: {
-      title: "Unterstützung wählen",
-      recommendedLabel: "Empfohlen",
-      stepTitles: {
-        tier: "Stufe wählen",
-        details: "Deine Angaben",
-        card: "Zahlungsmethode",
-        review: "Prüfen & Bestätigen"
-      },
-      stepDescriptions: {
-        tier: "Wähle die Stufe, die zu deiner Unterstützung passt.",
-        details: "Sag uns, wohin wir deine Belohnungen schicken sollen.",
-        card: "Gib deine Kartendaten im sicheren Stripe-Formular ein.",
-        review: "Überprüfe alles, bevor du deinen Beitrag abschließt."
-      },
-      payBtn: "Unterstützung abschließen",
-      continueBtn: "Weiter",
-      reviewBtn: "Zur Zusammenfassung",
-      processing: "Wird verarbeitet...",
-      successTitle: "Unterstützung erhalten",
-      successMsg: "Danke. Bestätigung per E-Mail erhalten.",
-      closeBtn: "Schließen",
-      backToTiers: "Zurück zur Auswahl",
-      backToDetails: "Angaben bearbeiten",
-      editDetails: "Angaben ändern",
-      editPayment: "Zahlungsmethode ändern",
-      selectedTier: "Gewählte Stufe",
-      testCardNotice: "Verwende die Stripe-Testkarte 4242 4242 4242 4242 mit beliebigem zukünftigen Ablaufdatum, CVC 123 und PLZ 12345.",
-      firstNameLabel: "Vorname",
-      lastNameLabel: "Nachname",
-      emailLabel: "E-Mail",
-      notesLabel: "Zusätzliche Hinweise",
-      notesOptionalHint: "Optional.",
-      summaryHeading: "Letzte Prüfung",
-      summaryContact: "Kontakt",
-      summaryNotes: "Hinweise",
-      summaryAmount: "Gesamt",
-      notesEmpty: "Keine zusätzlichen Hinweise.",
-      consentTerms: "Ich habe die Allgemeinen Geschäftsbedingungen gelesen und stimme zu.",
-      consentPrivacy: "Ich habe die Datenschutzerklärung gelesen und stimme zu.",
-      consentGameDev: "Ich verstehe, dass Shadowless ein Spiel in Entwicklung ist und digitale Belohnungen schrittweise je nach Entwicklungsfortschritt geliefert werden.",
-      consentRequired: "Bitte bestätige alle Zustimmungen, um deinen Beitrag abzuschließen.",
-      validation: {
-        required: "Dieses Feld ist erforderlich.",
-        email: "Bitte eine gültige E-Mail eingeben."
-      },
       availability: {
         available: "Noch {remaining} von {total}",
         soldOut: "Ausverkauft"
@@ -200,8 +181,8 @@ export const deContent: Content = {
         {
           id: "tier1",
           name: "Symbolische Unterstützung",
-          price: 5,
-          currency: " €",
+          price: SUPPORT_TIER_PRICES_CZK.tier1,
+          currency: " CZK",
           rewards: ["Digitaler Dank", "Name auf der Unterstützer-Seite der Website"],
           limit: TIER_LIMITS["tier1"] ?? undefined,
           sold: 0
@@ -209,8 +190,8 @@ export const deContent: Content = {
         {
           id: "tier2",
           name: "Name in den Credits",
-          price: 11,
-          currency: " €",
+          price: SUPPORT_TIER_PRICES_CZK.tier2,
+          currency: " CZK",
           rewards: ["Alle vorherigen Belohnungen", "Dein Name in den Spielcredits — Unterstützer-Sektion"],
           limit: TIER_LIMITS["tier2"] ?? undefined,
           sold: 0
@@ -218,8 +199,8 @@ export const deContent: Content = {
         {
           id: "tier3",
           name: "Digitale Spielkopie",
-          price: 17,
-          currency: " €",
+          price: SUPPORT_TIER_PRICES_CZK.tier3,
+          currency: " CZK",
           rewards: ["Alle vorherigen Belohnungen", "Digitale Kopie von Shadowless nach der Veröffentlichung. Bevorzugte Plattform ist Steam — die genaue Liefermethode wird gemäß den Regeln der Distributionsplattform zum Zeitpunkt der Veröffentlichung bestätigt."],
           limit: TIER_LIMITS["tier3"] ?? undefined,
           sold: 0
@@ -227,8 +208,8 @@ export const deContent: Content = {
         {
           id: "tier4",
           name: "Founder Pack",
-          price: 28,
-          currency: " €",
+          price: SUPPORT_TIER_PRICES_CZK.tier4,
+          currency: " CZK",
           rewards: ["Digitale Spielkopie", "Digitaler Soundtrack", "Wallpaper-Paket", "Name auf der Unterstützer-Seite"],
           limit: TIER_LIMITS["tier4"] ?? undefined,
           sold: 0
@@ -236,8 +217,8 @@ export const deContent: Content = {
         {
           id: "tier5",
           name: "Wahrheitssucher",
-          price: 51,
-          currency: " €",
+          price: SUPPORT_TIER_PRICES_CZK.tier5,
+          currency: " CZK",
           rewards: ["Alle vorherigen Belohnungen", "Digitales Artbook", "Lore-PDF-Dokument", "Name in den Spielcredits"],
           recommended: true,
           limit: TIER_LIMITS["tier5"] ?? undefined,
@@ -246,8 +227,8 @@ export const deContent: Content = {
         {
           id: "tier6",
           name: "Archivar",
-          price: 85,
-          currency: " €",
+          price: SUPPORT_TIER_PRICES_CZK.tier6,
+          currency: " CZK",
           rewards: ["Alle vorherigen Belohnungen", "Zugang zu Entwicklungs-Updates und Behind-the-Scenes-Materialien", "Zugang zur geschlossenen Community (bei Launch)"],
           limit: TIER_LIMITS["tier6"] ?? undefined,
           sold: 0
@@ -255,8 +236,8 @@ export const deContent: Content = {
         {
           id: "tier7",
           name: "Entwicklungs-Patron",
-          price: 170,
-          currency: " €",
+          price: SUPPORT_TIER_PRICES_CZK.tier7,
+          currency: " CZK",
           rewards: ["Alle vorherigen Belohnungen", "Zugang zu einem Test-Build, wenn verfügbar — Zeitplan abhängig vom Entwicklungsfortschritt", "Hervorgehobener Dank in den Credits und auf der Website"],
           limit: TIER_LIMITS["tier7"] ?? undefined,
           sold: 0
@@ -264,8 +245,8 @@ export const deContent: Content = {
         {
           id: "tier8",
           name: "Stimmen-Patron",
-          price: 340,
-          currency: " €",
+          price: SUPPORT_TIER_PRICES_CZK.tier8,
+          currency: " CZK",
           rewards: ["Alle vorherigen Belohnungen", "Besonderer Dank in der Sektion 'Voice & Audio Supporters'"],
           limit: TIER_LIMITS["tier8"] ?? undefined,
           sold: 0
@@ -273,8 +254,8 @@ export const deContent: Content = {
         {
           id: "tier9",
           name: "Produktions-Patron",
-          price: 680,
-          currency: " €",
+          price: SUPPORT_TIER_PRICES_CZK.tier9,
+          currency: " CZK",
           rewards: ["Besonderer Dank als bedeutender Produktionsunterstützer", "Prominenter Dank auf der Website und in den Spielcredits"],
           limit: TIER_LIMITS["tier9"] ?? undefined,
           sold: 0
@@ -282,24 +263,10 @@ export const deContent: Content = {
       ]
     }
   },
-  thankYou: {
-    title: "Danke",
-    subtitle: "Dein Beitrag wurde empfangen.",
-    orderLabel: "Bestell-ID",
-    tierLabel: "Gewählte Stufe",
-    amountLabel: "Beitragsbetrag",
-    supporterLabel: "Unterstützer",
-    emailLabel: "Kontakt-E-Mail",
-    paymentIdLabel: "Stripe-Zahlungs-ID",
-    notesLabel: "Hinweise",
-    notesEmpty: "Keine zusätzlichen Hinweise.",
-    emailNote: "Bestätigung und Beitragsdetails wurden an deine E-Mail gesendet.",
-    backBtn: "Zurück zur Website"
-  },
   terms: {
     title: "Allgemeine Geschäftsbedingungen",
     lastUpdatedLabel: "Zuletzt aktualisiert",
-    lastUpdatedValue: "27. Juni 2026",
+    lastUpdatedValue: "18. Dezember 2026",
     intro: "Diese Allgemeinen Geschäftsbedingungen regeln deine Teilnahme an der Shadowless-Crowdfunding-Kampagne von Petr Vurm (dem \"Schöpfer\"). Mit dem Abschicken eines Beitrags erkennst du die folgenden Bestimmungen an.",
     sections: [
       {
@@ -322,13 +289,13 @@ export const deContent: Content = {
         id: "pledges",
         heading: "3. Beiträge, Zahlungen und Steuern",
         paragraphs: [
-          "Alle Zahlungen werden über Stripe abgewickelt. Mit der Bestätigung deiner Unterstützung wird der bei deiner Stufe angezeigte Betrag sofort in der ausgewiesenen Währung belastet.",
-          "Beiträge sind endgültig und nicht erstattungsfähig, sofern zwingende Verbraucherschutzgesetze dir kein Widerrufsrecht einräumen. Der Schöpfer verwendet sämtliche Mittel ausschließlich für die Entwicklung und Verwaltung von Shadowless."
-        ],
+          "Neue Beiträge werden per Banküberweisung in CZK bezahlt. Frage zunächst per E-Mail die Verfügbarkeit der Belohnung und die Zahlungsinformationen an. Ein Beitrag wird nach Zahlungseingang und Zuordnung erfasst.",
+          "Der Schöpfer verwendet die erhaltenen Mittel für die Entwicklung und Verwaltung von Shadowless. Gesetzliche Verbraucherrechte bleiben unberührt."
+],
         bullets: [
-          "Deine Bank oder Kartenherausgeber kann Umrechnungsgebühren, Steuern oder sonstige Kosten erheben, die von dir zu tragen sind.",
-          "Stripe speichert Zahlungsdaten sicher; der Schöpfer erhält keinen Zugriff auf deine Karteninformationen."
-        ]
+          "Deine Bank kann Gebühren berechnen oder Währungen umrechnen. Stelle vor der Überweisung sicher, dass der bestätigte Betrag in CZK gutgeschrieben wird.",
+          "Die Website fragt keine Kartendaten ab. Zahlungsreferenzen und Bestätigungen werden privat verwaltet."
+]
       },
       {
         id: "rewards",
@@ -336,7 +303,7 @@ export const deContent: Content = {
         paragraphs: [
           "Jede Unterstützerstufe beschreibt vorgesehene digitale Belohnungen. Alle Belohnungen werden digital und elektronisch geliefert — es sind keine physischen Güter mit einer Stufe verbunden.",
           "Die angegebenen Lieferzeiten sind Schätzungen. Produktionszwänge können Anpassungen erforderlich machen; der Schöpfer informiert per E-Mail über Änderungen.",
-          "Sollte eine bestimmte Belohnung nicht umsetzbar sein, stellt der Schöpfer eine angemessene digitale Alternative gleichen oder höheren Wertes bereit. Rückerstattungen werden nicht gewährt."
+          "Falls eine bestimmte Belohnung nicht umsetzbar ist, stimmt der Schöpfer das weitere Vorgehen mit dem Unterstützer ab; etwaige Alternativen berühren gesetzliche Verbraucherrechte nicht."
         ]
       },
       {
@@ -365,8 +332,8 @@ export const deContent: Content = {
         ]
       }
     ],
-    pledgeReminderHeading: "Wichtiger Hinweis zur Nicht-Rückerstattung von Beiträgen",
-    pledgeReminderBody: "Alle Beiträge für die Shadowless-Kampagne gelten als nicht erstattungsfähige Zuwendungen, es sei denn, zwingendes Verbraucherrecht sieht etwas anderes vor. Digitale Belohnungen werden schrittweise je nach Entwicklungsfortschritt geliefert. Bei wesentlichen Änderungen des Umfangs oder Plans werden Unterstützer über die Website und per E-Mail informiert.",
+    pledgeReminderHeading: "Wichtige Informationen zu Beiträgen",
+    pledgeReminderBody: "Shadowless befindet sich in Entwicklung. Bestätige vor der Zahlung die Verfügbarkeit und Bedingungen der gewählten Belohnung per E-Mail. Gesetzliche Verbraucherrechte bleiben unberührt. Unterstützer werden über wesentliche Änderungen informiert.",
     contactHeading: "Kontakt",
     contactBusinessLabel: "Betreiber",
     contactBusinessValue: "Petr Vurm, Einzelunternehmer (Tschechische Republik)",
@@ -379,7 +346,7 @@ export const deContent: Content = {
   privacy: {
     title: "Datenschutzerklärung",
     lastUpdatedLabel: "Zuletzt aktualisiert",
-    lastUpdatedValue: "27. Juni 2026",
+    lastUpdatedValue: "18. Dezember 2026",
     intro: "Diese Datenschutzerklärung erläutert, wie Petr Vurm (\"der Schöpfer\") personenbezogene Daten im Rahmen der Shadowless-Crowdfunding-Kampagne auf shadowlessthegame.eu erhebt, verwendet und schützt.",
     sections: [
       {
@@ -393,9 +360,9 @@ export const deContent: Content = {
         id: "data-collected",
         heading: "2. Welche Daten wir erheben",
         paragraphs: [
-          "Bei einem Beitrag erheben wir: Vorname, Nachname, E-Mail-Adresse, optionale Hinweise, Zahlungsreferenz (Stripe Payment Intent ID), Beitragsbetrag, gewählte Stufe und Datum des Beitrags.",
-          "Vollständige Kartennummern oder Zahlungsdaten speichern wir nicht — diese werden ausschließlich von Stripe (stripe.com) verarbeitet. Details zur Datenverarbeitung durch Stripe findest du in deren Datenschutzrichtlinie."
-        ]
+          "Bei der manuellen Bestätigung eines Beitrags verarbeiten wir per E-Mail mitgeteilte Kontaktdaten, gewählte Belohnung, Betrag, Währung, Datum und Informationen, die zur Zuordnung der Banküberweisung und Lieferung der Belohnung erforderlich sind.",
+          "Auf der Website gibt es kein Zahlungsformular; die Zahlung erfolgt über deine Bank. Die öffentliche Übersicht enthält bestätigte Beträge und gegebenenfalls den mit Einwilligung veröffentlichten Namen oder Alias. E-Mail-Adressen und Bankzahlungsreferenzen werden nicht veröffentlicht."
+]
       },
       {
         id: "purpose",
@@ -407,7 +374,7 @@ export const deContent: Content = {
           "Verwaltung deines Beitrags und Lieferung digitaler Belohnungen — Rechtsgrundlage: Vertragserfüllung.",
           "Versand von Bestellbestätigungen und Kampagnen-Updates — Rechtsgrundlage: berechtigtes Interesse / Einwilligung.",
           "Erfüllung gesetzlicher und buchhalterischer Pflichten — Rechtsgrundlage: gesetzliche Verpflichtung.",
-          "Pflege der öffentlichen Unterstützerliste (Vorname, Nachname, Betrag) — Rechtsgrundlage: berechtigtes Interesse. Löschung kann jederzeit beantragt werden."
+          "Veröffentlichung eines Namens oder Alias und Beitrags in der öffentlichen Unterstützerliste — nur mit widerruflicher Einwilligung."
         ]
       },
       {
@@ -433,16 +400,16 @@ export const deContent: Content = {
           "Wir geben deine Daten ausschließlich an folgende Dienstleister weiter, um die Kampagne zu betreiben:",
         ],
         bullets: [
-          "Stripe, Inc. — Zahlungsabwicklung.",
-          "Resend / E-Mail-Dienstleister — Versand von Bestellbestätigungen.",
-          "Supabase / Datenbankhost — Speicherung von Beitragsdaten."
-        ]
+          "An der Überweisung beteiligte Banken — Zahlungsabwicklung.",
+          "E-Mail-Dienstleister — Kommunikation und Bestätigung von Beiträgen.",
+          "Website-Hosting — Veröffentlichung der öffentlichen Beitragsübersicht. Frühere Zahlungen und Datensätze können weiterhin den bisherigen Diensten Stripe und Supabase unterliegen."
+]
       },
       {
         id: "security",
         heading: "7. Sicherheit",
         paragraphs: [
-          "Wir treffen angemessene technische und organisatorische Maßnahmen zum Schutz deiner personenbezogenen Daten. Alle Zahlungsdaten werden ausschließlich über die PCI-DSS-konforme Infrastruktur von Stripe verarbeitet.",
+          "Private Aufzeichnungen und Bankzahlungsinformationen werden weder im Repository noch auf der Website veröffentlicht. Der Zugriff ist auf befugte Personen zur Verwaltung der Beiträge begrenzt.",
           "Im Falle eines Datenschutzvorfalls, der deine Rechte gefährdet, werden wir die zuständige Aufsichtsbehörde und betroffene Personen gemäß gesetzlichen Anforderungen informieren."
         ]
       }

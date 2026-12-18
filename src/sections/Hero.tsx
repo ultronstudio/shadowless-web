@@ -2,7 +2,7 @@
 /* eslint-disable @next/next/no-img-element */
 
 import { ChevronDown } from "lucide-react";
-import { STEAM_URL, STARTOVAC_URL } from "@/constants";
+import { STEAM_URL } from "@/constants";
 import type { Content } from "@/types";
 import Image from "next/image";
 
@@ -24,7 +24,7 @@ export default function Hero({ content }: HeroProps) {
   return (
     <section
       id="hero"
-      className="relative h-screen w-full flex flex-col items-center justify-center overflow-hidden bg-void"
+      className="relative min-h-svh w-full flex flex-col items-center justify-center overflow-hidden bg-void py-24"
     >
       <div className="absolute inset-0 z-0">
         <img
@@ -64,35 +64,26 @@ export default function Hero({ content }: HeroProps) {
         </p>
 
         <div className="flex flex-col items-center gap-4 opacity-0 animate-[fadeIn_1s_ease-in_forwards_1s] w-full max-w-sm">
-          <button
-            onClick={scrollToCrowdfunding}
-            className="cursor-pointer w-full group relative px-10 py-4 bg-blood hover:bg-red-900 text-white transition-all duration-300 overflow-hidden font-serif tracking-[0.2em] uppercase text-sm shadow-[0_0_20px_rgba(138,11,11,0.3)] hover:shadow-[0_0_40px_rgba(138,11,11,0.6)]"
-          >
-            {content.support}
-          </button>
-
-          <a
-            href={STARTOVAC_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-full group relative px-10 py-3 bg-transparent border border-zinc-600 hover:border-zinc-400 transition-all duration-300 overflow-hidden font-serif tracking-[0.2em] uppercase text-sm text-zinc-400 hover:text-zinc-200 text-center"
-          >
-            {content.supportStartovac}
-          </a>
-
           <a
             href={STEAM_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-zinc-600 hover:text-zinc-400 transition-colors font-serif tracking-[0.2em] uppercase text-xs mt-1"
+            className="w-full group relative px-10 py-4 bg-blood hover:bg-red-900 text-white transition-all duration-300 overflow-hidden font-serif tracking-[0.2em] uppercase text-sm shadow-[0_0_20px_rgba(138,11,11,0.3)] hover:shadow-[0_0_40px_rgba(138,11,11,0.6)] text-center"
           >
             {content.wishlist}
           </a>
+
+          <button
+            onClick={scrollToCrowdfunding}
+            className="cursor-pointer w-full group relative px-10 py-3 bg-transparent border border-zinc-600 hover:border-zinc-400 transition-all duration-300 overflow-hidden font-serif tracking-[0.2em] uppercase text-sm text-zinc-400 hover:text-zinc-200 text-center"
+          >
+            {content.support}
+          </button>
         </div>
       </div>
 
       <div
-        className="absolute bottom-12 cursor-pointer text-zinc-500 hover:text-blood transition-colors animate-bounce"
+        className="absolute bottom-6 cursor-pointer text-zinc-500 hover:text-blood transition-colors animate-bounce"
         onClick={scrollToLore}
       >
         <ChevronDown size={40} strokeWidth={1} />
