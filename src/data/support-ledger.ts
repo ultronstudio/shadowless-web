@@ -15,9 +15,11 @@ export interface ConfirmedContribution {
   displayName?: string;
 }
 
-// Set true only after reconciling all previously received contributions,
-// including earlier Stripe payments, and importing them once in this ledger.
-export const HISTORY_RECONCILED: boolean = false;
+// The project owner confirmed there were no previous payments or reservations.
+export const HISTORY_RECONCILED: boolean = true;
 export const CONFIRMED_CONTRIBUTIONS: readonly ConfirmedContribution[] = [
   // Add entries only once the corresponding payment is confirmed in your bank/records.
 ];
+
+// Optional aggregate reservation counts, only for currently held unpaid slots.
+export const RESERVED_TIER_COUNTS: Partial<Record<SupportTierId, number>> = {};

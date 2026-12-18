@@ -8,7 +8,7 @@ import path from "node:path";
 const modules = new Map();
 function readModule(filename) {
   if (!modules.has(filename)) modules.set(filename, new SourceTextModule(
-    stripTypeScriptTypes(readFileSync(filename, "utf8")), { identifier: filename }
+    stripTypeScriptTypes(readFileSync(filename, "utf8"), { mode: "transform" }), { identifier: filename }
   ));
   return modules.get(filename);
 }
@@ -24,8 +24,8 @@ async function load(filename) {
   if (module.status !== "evaluated") await module.evaluate();
   return module.namespace;
 }
-const { summarizeContributions, formatCzk } = await load("src/lib/support.ts");
-const { CONFIRMED_CONTRIBUTIONS } = await load("src/data/support-ledger.ts");
+const { summarizeContributions, formatCzk, createPaymentOrderId, tierAvailability, supportPaymentPayload } = await load("src/lib/support.ts");
+const { CONFIRMED_CONTRIBUTIONS, RESERVED_TIER_COUNTS, HISTORY_RECONCILED } = await load("src/data/support-ledger.ts");
 const { SUPPORT_ACCOUNT, SUPPORT_TIER_PRICES_CZK } = await load("src/constants/support.ts");
 const { TIER_LIMITS } = await load("src/constants/tiers.ts");
 const { tierCounts } = summarizeContributions(CONFIRMED_CONTRIBUTIONS);
@@ -56,4 +56,25 @@ for (const lang of ["cs", "en", "de"]) {
 }
 const iban = SUPPORT_ACCOUNT.iban.replace(/\s/g, "");
 assert.equal(BigInt((iban.slice(4) + iban.slice(0, 4)).replace(/[A-Z]/g, c => String(c.charCodeAt(0) - 55))) % 97n, 1n);
-console.log("Support ledger, localization, tier, currency and IBAN checks passed.");
+const { paymentQrMatrix } = await load("src/lib/payment-qr.ts");
+for (const tierId of Object.keys(SUPPORT_TIER_PRICES_CZK)) {
+  const orderId = createPaymentOrderId();
+  assert.match(orderId, /^[1-9]\d{9}$/);
+  const payment = supportPaymentPayload(tierId, orderId);
+  assert(payment.includes("ACC:" + iban + "*"));
+  assert(payment.includes("AM:" + SUPPORT_TIER_PRICES_CZK[tierId].toFixed(2) + "*"));
+  assert(payment.includes("CC:CZK*X-VS:" + orderId + "*"));
+  const matrix = paymentQrMatrix(payment);
+  assert(matrix.length >= 21 && matrix.every(row => row.length === matrix.length));
+  const state = tierAvailability(tierId, tierCounts, RESERVED_TIER_COUNTS, HISTORY_RECONCILED);
+  assert.equal(state.limit, TIER_LIMITS[tierId]);
+}
+assert.throws(() => supportPaymentPayload("tier1", "1234"));
+assert.throws(() => supportPaymentPayload("tier10", "1234567890"));
+assert.deepEqual(tierAvailability("tier9", {tier9: 10}, {tier9: 3}, true), {limit:15, remaining:2, soldOut:false, canPayDirect:true});
+assert.deepEqual(tierAvailability("tier9", {tier9: 14}, {}, true), {limit:15, remaining:1, soldOut:false, canPayDirect:false});
+assert.deepEqual(tierAvailability("tier9", {tier9: 15}, {}, true), {limit:15, remaining:0, soldOut:true, canPayDirect:false});
+assert.equal(tierAvailability("tier9", {}, {}, false).canPayDirect, false);
+assert.equal(tierAvailability("tier1", {}, {}, false).canPayDirect, true);
+assert.throws(() => tierAvailability("tier9", {}, {tier9:-1}, true));
+console.log("Support ledger, availability, IBAN, unique-style order IDs and dynamic QR matrices passed.");
