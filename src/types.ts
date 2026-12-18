@@ -113,6 +113,7 @@ export interface Content {
   };
   crowdfunding: {
     bank: {
+      chooseTier: string;
       currencyNotice: string;
       tierLabel: string;
       availabilityNotice: string;

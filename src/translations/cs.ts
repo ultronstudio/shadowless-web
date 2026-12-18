@@ -19,7 +19,7 @@ export const csContent: Content = {
   },
   lore: {
     label: "Příběh",
-    title: "Nový domov",
+    title: "Adamsova rodina",
     p1: "Dalton Adams se svou manželkou Lucy a synem Ethanem přijíždí do nového domova.",
     p2: "Dalton Adams se svou manželkou Lucy a synem Ethanem přijíždí do nového domova. Nový dům představuje příležitost začít znovu a vytvořit si společné vzpomínky.",
     p3: "Zpočátku se zdá být všechno v pořádku. Postupně se však objevují drobné nesrovnalosti. Předměty nejsou tam, kde by měly být, a známé prostory se mění.",
@@ -27,8 +27,8 @@ export const csContent: Content = {
     p4: "Čím více se dozvídáte o Daltonovi a jeho rodině, tím obtížnější je rozlišit skutečnost od vlastních představ."
   },
   about: {
-    title: "O hře",
-    titleHighlight: "",
+    title: "Známý svět.",
+    titleHighlight: "Neznámá pravidla.",
     envDescription: "Prozkoumávejte detailně zpracované prostředí, které se proměňuje společně s vývojem příběhu. Místa, která zpočátku působí bezpečně, se postupně stávají zdrojem neklidu. Za zdánlivě obyčejnými detaily se mohou skrývat významné souvislosti.",
     gameplayTitle: "Hratelnost",
     gameplayPoints: [
@@ -71,6 +71,7 @@ export const csContent: Content = {
   },
   crowdfunding: {
     bank: {
+      "chooseTier": "Odměny za podporu",
       "currencyNotice": "Při zahraničním převodu ověřte kurz a poplatky své banky. Částka má být připsána v CZK.",
       "tierLabel": "Úroveň podpory",
       "availabilityNotice": "Dostupnost ověříme e-mailem",
