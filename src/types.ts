@@ -113,25 +113,33 @@ export interface Content {
   };
   crowdfunding: {
     bank: {
-      chooseTier: string;
       currencyNotice: string;
       tierLabel: string;
       availabilityNotice: string;
       beforeTransfer: string;
       request: string;
-      emailFallback: string;
       readTerms: string;
       terms: string;
       privacy: string;
       bankTitle: string;
       paymentNote: string;
+      qrTitle: string;
+      startNote: string;
+      startPayment: string;
+      newPayment: string;
+      downloadQr: string;
+      reference: string;
+      afterTransfer: string;
+      notifyPayment: string;
+      paidEmailBody: string;
+      and: string;
+      stockNote: string;
       recipient: string;
       account: string;
       amount: string;
       copy: string;
       copied: string;
       copyFailed: string;
-      referenceNote: string;
       emailBody: string;
       progressTitle: string;
       contributions: string;

@@ -4,21 +4,19 @@ import Link from "next/link";
 import { useLanguageContext } from "@/context/LanguageContext";
 
 export default function PrivacyPageClient() {
-  const { content, isSwitching } = useLanguageContext();
+  const { content } = useLanguageContext();
   const privacy = content.privacy;
 
   return (
     <main
-      className={`min-h-screen bg-void text-zinc-100 py-24 transition-opacity duration-300 ${
-        isSwitching ? "opacity-80" : "opacity-100"
-      }`}
+      className="min-h-screen bg-void text-zinc-100 py-12 md:py-16"
     >
       <div className="max-w-4xl mx-auto px-6 space-y-16">
         <header className="space-y-4 text-center">
-          <p className="text-xs uppercase tracking-[0.35em] text-zinc-500">
+          <p className="text-xs text-zinc-500">
             {privacy.lastUpdatedLabel}: {privacy.lastUpdatedValue}
           </p>
-          <h1 className="text-3xl md:text-5xl font-serif uppercase tracking-[0.2em]">
+          <h1 className="text-3xl md:text-5xl font-serif">
             {privacy.title}
           </h1>
           <p className="text-sm md:text-base text-zinc-300 leading-relaxed max-w-2xl mx-auto">
@@ -29,7 +27,7 @@ export default function PrivacyPageClient() {
         <div className="space-y-12">
           {privacy.sections.map((section) => (
             <article key={section.id} className="space-y-4">
-              <h2 className="font-serif text-xl uppercase tracking-[0.25em] text-white">
+              <h2 className="font-serif text-xl text-white">
                 {section.heading}
               </h2>
               {section.paragraphs.map((paragraph, index) => (
@@ -51,13 +49,13 @@ export default function PrivacyPageClient() {
           ))}
         </div>
 
-        <section className="rounded border border-zinc-800 bg-zinc-900/60 p-6">
-          <h2 className="font-serif uppercase tracking-[0.25em] text-white text-xl mb-4">
+        <section className="border border-zinc-800 p-6">
+          <h2 className="font-serif text-white text-xl mb-4">
             {privacy.contactHeading}
           </h2>
           <a
             href={`mailto:${privacy.contactEmail}`}
-            className="text-blood hover:text-red-400 transition-colors text-sm"
+            className="text-zinc-200 underline hover:text-white text-sm"
           >
             {privacy.contactEmail}
           </a>
@@ -66,7 +64,7 @@ export default function PrivacyPageClient() {
         <div className="flex flex-col items-center gap-3">
           <Link
             href="/"
-            className="text-xs uppercase tracking-[0.3em] text-zinc-500 hover:text-white transition-colors"
+            className="text-xs text-zinc-500 hover:text-white"
           >
             &larr; {privacy.backLinkLabel}
           </Link>
